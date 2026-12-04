@@ -1,31 +1,31 @@
 {
- "generatedAt": "2026-12-04T08:36+05:30",
- "universe": 498,
+ "generatedAt": "2026-12-05T00:55+05:30",
+ "universe": 499,
  "method": "equal-weighted across Nifty 500 constituents by NSE industry",
  "sectors": [
   {
    "sector": "Financial Services",
-   "stocks": 97,
+   "stocks": 98,
    "chg1d": NaN,
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 43,
-   "above200": 49,
-   "avgRsi": 50.05,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 49.86,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
+     "symbol": "YESBANK",
+     "ret1w": NaN
+    },
+    {
+     "symbol": "UNIONBANK",
+     "ret1w": NaN
+    },
+    {
      "symbol": "UTIAMC",
-     "ret1w": NaN
-    },
-    {
-     "symbol": "TATAINVEST",
-     "ret1w": NaN
-    },
-    {
-     "symbol": "TATACAP",
      "ret1w": NaN
     }
    ],
@@ -36,7 +36,7 @@
     },
     {
      "symbol": "AUBANK",
-     "ret1w": -2.34
+     "ret1w": NaN
     },
     {
      "symbol": "AADHARHFC",
@@ -45,11 +45,11 @@
    ],
    "topToday": [
     {
-     "symbol": "UTIAMC",
+     "symbol": "YESBANK",
      "chg1d": NaN
     },
     {
-     "symbol": "TATAINVEST",
+     "symbol": "UNIONBANK",
      "chg1d": NaN
     }
    ]
@@ -61,46 +61,46 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 33,
-   "above200": 39,
-   "avgRsi": 52.69,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 53.0,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "USHAMART",
+     "symbol": "ZENTEC",
      "ret1w": NaN
     },
     {
-     "symbol": "TRITURBINE",
+     "symbol": "WELCORP",
      "ret1w": NaN
     },
     {
-     "symbol": "TIMKEN",
+     "symbol": "WAAREEENER",
      "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ABB",
-     "ret1w": 6.87
+     "ret1w": NaN
     },
     {
      "symbol": "AIAENG",
      "ret1w": NaN
     },
     {
-     "symbol": "ASHOKLEY",
-     "ret1w": -3.73
+     "symbol": "APLAPOLLO",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "USHAMART",
+     "symbol": "ZENTEC",
      "chg1d": NaN
     },
     {
-     "symbol": "TRITURBINE",
+     "symbol": "WELCORP",
      "chg1d": NaN
     }
    ]
@@ -112,46 +112,46 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 45,
-   "above200": 50,
-   "avgRsi": 49.26,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 48.18,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
+    {
+     "symbol": "ULTRACEMCO",
+     "ret1w": NaN
+    },
     {
      "symbol": "RAMCOCEM",
      "ret1w": NaN
     },
     {
-     "symbol": "NUVOCO",
+     "symbol": "SHREECEM",
      "ret1w": NaN
-    },
-    {
-     "symbol": "JSWCEMENT",
-     "ret1w": 1.77
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ACC",
-     "ret1w": -4.57
+     "ret1w": NaN
     },
     {
-     "symbol": "GRASIM",
-     "ret1w": -4.44
+     "symbol": "AMBUJACEM",
+     "ret1w": NaN
     },
     {
      "symbol": "DALBHARAT",
-     "ret1w": -4.41
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "RAMCOCEM",
+     "symbol": "ULTRACEMCO",
      "chg1d": NaN
     },
     {
-     "symbol": "NUVOCO",
+     "symbol": "RAMCOCEM",
      "chg1d": NaN
     }
    ]
@@ -163,46 +163,46 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 37,
-   "above200": 20,
-   "avgRsi": 46.21,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 46.27,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "RPOWER",
+     "symbol": "VEDPOWER",
      "ret1w": NaN
     },
     {
-     "symbol": "JSWENERGY",
+     "symbol": "TORNTPOWER",
      "ret1w": NaN
     },
     {
-     "symbol": "CLEANMAX",
-     "ret1w": 3.83
+     "symbol": "TATAPOWER",
+     "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "ADANIGREEN",
-     "ret1w": -9.22
-    },
-    {
-     "symbol": "ADANIPOWER",
-     "ret1w": -3.98
-    },
-    {
      "symbol": "ACMESOLAR",
-     "ret1w": -2.0
+     "ret1w": NaN
+    },
+    {
+     "symbol": "ADANIENSOL",
+     "ret1w": NaN
+    },
+    {
+     "symbol": "ADANIGREEN",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "RPOWER",
+     "symbol": "VEDPOWER",
      "chg1d": NaN
     },
     {
-     "symbol": "JSWENERGY",
+     "symbol": "TORNTPOWER",
      "chg1d": NaN
     }
    ]
@@ -214,19 +214,19 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 36,
-   "above200": 40,
-   "avgRsi": 55.2,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 55.76,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "VBL",
-     "ret1w": -0.28
+     "symbol": "ZYDUSWELL",
+     "ret1w": NaN
     },
     {
-     "symbol": "ZYDUSWELL",
-     "ret1w": -0.36
+     "symbol": "VBL",
+     "ret1w": NaN
     },
     {
      "symbol": "UNITDSPR",
@@ -235,25 +235,25 @@
    ],
    "topLosers1w": [
     {
-     "symbol": "BRITANNIA",
-     "ret1w": -6.74
+     "symbol": "AWL",
+     "ret1w": NaN
     },
     {
-     "symbol": "DABUR",
-     "ret1w": -2.87
+     "symbol": "ABDL",
+     "ret1w": NaN
     },
     {
-     "symbol": "ITC",
-     "ret1w": -2.61
+     "symbol": "AVANTIFEED",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
      "symbol": "ZYDUSWELL",
-     "chg1d": 1.41
+     "chg1d": NaN
     },
     {
-     "symbol": "UNITDSPR",
+     "symbol": "VBL",
      "chg1d": NaN
     }
    ]
@@ -265,33 +265,33 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 27,
-   "above200": 29,
-   "avgRsi": 53.75,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 53.77,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "SWANCORP",
+     "symbol": "UPL",
      "ret1w": NaN
     },
     {
-     "symbol": "SOLARINDS",
-     "ret1w": 12.6
+     "symbol": "TATACHEM",
+     "ret1w": NaN
     },
     {
-     "symbol": "SUMICHEM",
-     "ret1w": 5.18
+     "symbol": "SWANCORP",
+     "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
      "symbol": "AARTIIND",
-     "ret1w": 5.26
+     "ret1w": NaN
     },
     {
      "symbol": "AETHER",
-     "ret1w": 13.75
+     "ret1w": NaN
     },
     {
      "symbol": "ANURAS",
@@ -300,12 +300,12 @@
    ],
    "topToday": [
     {
-     "symbol": "SWANCORP",
+     "symbol": "UPL",
      "chg1d": NaN
     },
     {
-     "symbol": "SRF",
-     "chg1d": 0.69
+     "symbol": "TATACHEM",
+     "chg1d": NaN
     }
    ]
   },
@@ -316,9 +316,9 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 45,
-   "above200": 74,
-   "avgRsi": 60.06,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 60.97,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
@@ -328,7 +328,7 @@
     },
     {
      "symbol": "WOCKPHARMA",
-     "ret1w": 6.61
+     "ret1w": NaN
     },
     {
      "symbol": "VIJAYA",
@@ -345,8 +345,8 @@
      "ret1w": NaN
     },
     {
-     "symbol": "EMCURE",
-     "ret1w": -4.53
+     "symbol": "AJANTPHARM",
+     "ret1w": NaN
     }
    ],
    "topToday": [
@@ -355,7 +355,7 @@
      "chg1d": NaN
     },
     {
-     "symbol": "VIJAYA",
+     "symbol": "WOCKPHARMA",
      "chg1d": NaN
     }
    ]
@@ -367,29 +367,29 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 15,
-   "above200": 9,
-   "avgRsi": 45.19,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 44.62,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "VAML",
-     "ret1w": 11.13
+     "symbol": "VEDL",
+     "ret1w": NaN
     },
     {
      "symbol": "VISL",
-     "ret1w": 2.14
+     "ret1w": NaN
     },
     {
-     "symbol": "SARDAEN",
+     "symbol": "VAML",
      "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ADANIENT",
-     "ret1w": -2.22
+     "ret1w": NaN
     },
     {
      "symbol": "GRAVITA",
@@ -402,12 +402,12 @@
    ],
    "topToday": [
     {
-     "symbol": "VISL",
-     "chg1d": 1.93
+     "symbol": "VEDL",
+     "chg1d": NaN
     },
     {
-     "symbol": "VEDL",
-     "chg1d": 0.15
+     "symbol": "VISL",
+     "chg1d": NaN
     }
    ]
   },
@@ -418,9 +418,9 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 57,
-   "above200": 89,
-   "avgRsi": 53.72,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 53.69,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
@@ -429,26 +429,26 @@
      "ret1w": NaN
     },
     {
-     "symbol": "MMTC",
+     "symbol": "SCI",
      "ret1w": NaN
     },
     {
-     "symbol": "JSWINFRA",
+     "symbol": "REDINGTON",
      "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "REDINGTON",
-     "ret1w": -3.58
+     "symbol": "ADANIPORTS",
+     "ret1w": NaN
     },
     {
-     "symbol": "INDIGO",
-     "ret1w": -2.24
+     "symbol": "CMPDI",
+     "ret1w": NaN
     },
     {
-     "symbol": "SCI",
-     "ret1w": -1.09
+     "symbol": "CONCOR",
+     "ret1w": NaN
     }
    ],
    "topToday": [
@@ -457,7 +457,7 @@
      "chg1d": NaN
     },
     {
-     "symbol": "MMTC",
+     "symbol": "SCI",
      "chg1d": NaN
     }
    ]
@@ -469,46 +469,46 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 42,
-   "above200": 42,
-   "avgRsi": 49.68,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 50.09,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
+     "symbol": "VOGL",
+     "ret1w": NaN
+    },
+    {
+     "symbol": "RELIANCE",
+     "ret1w": NaN
+    },
+    {
      "symbol": "PETRONET",
-     "ret1w": NaN
-    },
-    {
-     "symbol": "OIL",
-     "ret1w": NaN
-    },
-    {
-     "symbol": "MRPL",
      "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "BPCL",
-     "ret1w": -5.53
+     "symbol": "ATGL",
+     "ret1w": NaN
     },
     {
-     "symbol": "RELIANCE",
-     "ret1w": -4.33
+     "symbol": "AEGISLOG",
+     "ret1w": NaN
     },
     {
-     "symbol": "BHARATCOAL",
-     "ret1w": -3.53
+     "symbol": "AEGISVOPAK",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "PETRONET",
+     "symbol": "VOGL",
      "chg1d": NaN
     },
     {
-     "symbol": "OIL",
+     "symbol": "RELIANCE",
      "chg1d": NaN
     }
    ]
@@ -520,15 +520,15 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 46,
-   "above200": 78,
-   "avgRsi": 58.48,
+   "above50": 0,
+   "above200": 50,
+   "avgRsi": 57.62,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
      "symbol": "SOBHA",
-     "ret1w": 2.8
+     "ret1w": NaN
     },
     {
      "symbol": "SIGNATURE",
@@ -541,25 +541,25 @@
    ],
    "topLosers1w": [
     {
-     "symbol": "GODREJPROP",
-     "ret1w": -7.43
+     "symbol": "ABREL",
+     "ret1w": NaN
     },
     {
-     "symbol": "PHOENIXLTD",
-     "ret1w": -2.23
+     "symbol": "ANANTRAJ",
+     "ret1w": NaN
     },
     {
-     "symbol": "BIRET",
-     "ret1w": -1.6
+     "symbol": "BRIGADE",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "SIGNATURE",
+     "symbol": "SOBHA",
      "chg1d": NaN
     },
     {
-     "symbol": "PRESTIGE",
+     "symbol": "SIGNATURE",
      "chg1d": NaN
     }
    ]
@@ -571,47 +571,47 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 38,
-   "above200": 33,
-   "avgRsi": 47.07,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 47.03,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
      "symbol": "TECHNOE",
-     "ret1w": 10.15
+     "ret1w": NaN
+    },
+    {
+     "symbol": "RVNL",
+     "ret1w": NaN
     },
     {
      "symbol": "RITES",
      "ret1w": NaN
-    },
-    {
-     "symbol": "ENGINERSIN",
-     "ret1w": 6.63
     }
    ],
    "topLosers1w": [
     {
+     "symbol": "AFCONS",
+     "ret1w": NaN
+    },
+    {
      "symbol": "CEMPRO",
-     "ret1w": -9.65
+     "ret1w": NaN
     },
     {
-     "symbol": "IRB",
-     "ret1w": -3.41
-    },
-    {
-     "symbol": "KEC",
-     "ret1w": -2.4
+     "symbol": "ENGINERSIN",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "RITES",
+     "symbol": "TECHNOE",
      "chg1d": NaN
     },
     {
-     "symbol": "ENGINERSIN",
-     "chg1d": 1.37
+     "symbol": "RVNL",
+     "chg1d": NaN
     }
    ]
   },
@@ -622,22 +622,22 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 48,
-   "above200": 76,
-   "avgRsi": 52.02,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 51.89,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "TATAELXSI",
+     "symbol": "ZENSARTECH",
      "ret1w": NaN
     },
     {
-     "symbol": "NETWEB",
-     "ret1w": 10.39
+     "symbol": "WIPRO",
+     "ret1w": NaN
     },
     {
-     "symbol": "LTM",
+     "symbol": "TECHM",
      "ret1w": NaN
     }
    ],
@@ -647,21 +647,21 @@
      "ret1w": NaN
     },
     {
-     "symbol": "HCLTECH",
-     "ret1w": -6.14
+     "symbol": "BSOFT",
+     "ret1w": NaN
     },
     {
-     "symbol": "INTELLECT",
-     "ret1w": -6.02
+     "symbol": "BBOX",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
      "symbol": "ZENSARTECH",
-     "chg1d": 3.59
+     "chg1d": NaN
     },
     {
-     "symbol": "TATAELXSI",
+     "symbol": "WIPRO",
      "chg1d": NaN
     }
    ]
@@ -673,46 +673,46 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 42,
-   "above200": 46,
-   "avgRsi": 54.93,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 54.98,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
-     "symbol": "TIINDIA",
+     "symbol": "ZFCVINDIA",
      "ret1w": NaN
     },
     {
-     "symbol": "SONACOMS",
-     "ret1w": 9.93
+     "symbol": "UNOMINDA",
+     "ret1w": NaN
     },
     {
-     "symbol": "UNOMINDA",
-     "ret1w": 2.88
+     "symbol": "TIINDIA",
+     "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ARE&M",
-     "ret1w": -0.15
+     "ret1w": NaN
     },
     {
      "symbol": "APOLLOTYRE",
      "ret1w": NaN
     },
     {
-     "symbol": "GABRIEL",
-     "ret1w": -6.97
+     "symbol": "ASAHIINDIA",
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "UNOMINDA",
-     "chg1d": 3.62
+     "symbol": "ZFCVINDIA",
+     "chg1d": NaN
     },
     {
-     "symbol": "TIINDIA",
+     "symbol": "UNOMINDA",
      "chg1d": NaN
     }
    ]
@@ -724,9 +724,9 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 44,
-   "above200": 60,
-   "avgRsi": 51.53,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 52.17,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
@@ -735,26 +735,26 @@
      "ret1w": NaN
     },
     {
-     "symbol": "THANGAMAYL",
+     "symbol": "VOLTAS",
      "ret1w": NaN
     },
     {
-     "symbol": "PGEL",
-     "ret1w": 0.31
+     "symbol": "TITAN",
+     "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "CROMPTON",
-     "ret1w": -10.22
+     "symbol": "AMBER",
+     "ret1w": NaN
+    },
+    {
+     "symbol": "ASIANPAINT",
+     "ret1w": NaN
     },
     {
      "symbol": "BATAINDIA",
-     "ret1w": -3.46
-    },
-    {
-     "symbol": "BLUESTARCO",
-     "ret1w": -1.13
+     "ret1w": NaN
     }
    ],
    "topToday": [
@@ -764,7 +764,7 @@
     },
     {
      "symbol": "VOLTAS",
-     "chg1d": 2.27
+     "chg1d": NaN
     }
    ]
   },
@@ -775,22 +775,22 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 43,
-   "above200": 60,
-   "avgRsi": 55.71,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 55.51,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
+     "symbol": "VMM",
+     "ret1w": NaN
+    },
+    {
      "symbol": "URBANCO",
-     "ret1w": 14.74
+     "ret1w": NaN
     },
     {
      "symbol": "TRENT",
-     "ret1w": 5.59
-    },
-    {
-     "symbol": "TBOTEK",
      "ret1w": NaN
     }
    ],
@@ -801,20 +801,20 @@
     },
     {
      "symbol": "BLS",
-     "ret1w": 6.15
+     "ret1w": NaN
     },
     {
      "symbol": "FIRSTCRY",
-     "ret1w": 8.43
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
-     "symbol": "URBANCO",
-     "chg1d": 5.85
+     "symbol": "VMM",
+     "chg1d": NaN
     },
     {
-     "symbol": "TBOTEK",
+     "symbol": "URBANCO",
      "chg1d": NaN
     }
    ]
@@ -826,15 +826,15 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 9,
-   "above200": 40,
-   "avgRsi": 45.95,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 46.25,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
      "symbol": "IDEA",
-     "ret1w": 2.59
+     "ret1w": NaN
     },
     {
      "symbol": "TEJASNET",
@@ -842,13 +842,13 @@
     },
     {
      "symbol": "TTML",
-     "ret1w": -0.16
+     "ret1w": NaN
     }
    ],
    "topLosers1w": [
     {
      "symbol": "BHARTIARTL",
-     "ret1w": -2.31
+     "ret1w": NaN
     },
     {
      "symbol": "BHARTIHEXA",
@@ -856,13 +856,13 @@
     },
     {
      "symbol": "HFCL",
-     "ret1w": 8.63
+     "ret1w": NaN
     }
    ],
    "topToday": [
     {
      "symbol": "IDEA",
-     "chg1d": 2.23
+     "chg1d": NaN
     },
     {
      "symbol": "TEJASNET",
@@ -879,7 +879,7 @@
    "ret3m": NaN,
    "above50": 0,
    "above200": null,
-   "avgRsi": 55.7,
+   "avgRsi": 50.3,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
@@ -908,9 +908,9 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 20,
-   "above200": 0,
-   "avgRsi": 56.9,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 58.24,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
@@ -920,7 +920,7 @@
     },
     {
      "symbol": "VTL",
-     "ret1w": 3.4
+     "ret1w": NaN
     },
     {
      "symbol": "TRIDENT",
@@ -934,7 +934,7 @@
     },
     {
      "symbol": "PAGEIND",
-     "ret1w": 3.05
+     "ret1w": NaN
     },
     {
      "symbol": "TRIDENT",
@@ -948,7 +948,7 @@
     },
     {
      "symbol": "VTL",
-     "chg1d": 1.39
+     "chg1d": NaN
     }
    ]
   },
@@ -959,15 +959,15 @@
    "ret1w": NaN,
    "ret1m": NaN,
    "ret3m": NaN,
-   "above50": 25,
-   "above200": 50,
-   "avgRsi": 48.95,
+   "above50": 0,
+   "above200": null,
+   "avgRsi": 49.77,
    "score": NaN,
    "trend": "Neutral",
    "topGainers1w": [
     {
      "symbol": "ZEEL",
-     "ret1w": 2.29
+     "ret1w": NaN
     },
     {
      "symbol": "SUNTV",
@@ -981,7 +981,7 @@
    "topLosers1w": [
     {
      "symbol": "PVRINOX",
-     "ret1w": 1.67
+     "ret1w": NaN
     },
     {
      "symbol": "PFOCUS",
@@ -995,7 +995,7 @@
    "topToday": [
     {
      "symbol": "ZEEL",
-     "chg1d": 0.87
+     "chg1d": NaN
     },
     {
      "symbol": "SUNTV",
