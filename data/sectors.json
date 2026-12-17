@@ -1,1121 +1,1121 @@
 {
- "generatedAt": "2026-12-17T13:51+05:30",
+ "generatedAt": "2026-12-17T22:24+05:30",
  "universe": 499,
  "method": "equal-weighted across Nifty 500 constituents by NSE industry",
  "sectors": [
   {
    "sector": "Healthcare",
    "stocks": 44,
-   "chg1d": 1.08,
-   "ret1w": 2.04,
-   "ret1m": 7.4,
-   "ret3m": 9.7,
-   "above50": 89,
+   "chg1d": 1.28,
+   "ret1w": 2.33,
+   "ret1m": 7.98,
+   "ret3m": 10.68,
+   "above50": 91,
    "above200": 84,
-   "avgRsi": 60.71,
-   "score": 31.9,
+   "avgRsi": 60.66,
+   "score": 34.4,
    "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "POLYMED",
-     "ret1w": 12.07
+     "ret1w": 12.17
     },
     {
-     "symbol": "RUBICON",
-     "ret1w": 9.21
+     "symbol": "ASTERDM",
+     "ret1w": 11.01
     },
     {
-     "symbol": "SUNPHARMA",
-     "ret1w": 8.9
+     "symbol": "GLENMARK",
+     "ret1w": 10.07
     }
    ],
    "topLosers1w": [
     {
      "symbol": "WOCKPHARMA",
-     "ret1w": -5.47
-    },
-    {
-     "symbol": "ONESOURCE",
-     "ret1w": -4.0
+     "ret1w": -5.42
     },
     {
      "symbol": "SYNGENE",
-     "ret1w": -3.85
+     "ret1w": -4.19
+    },
+    {
+     "symbol": "ONESOURCE",
+     "ret1w": -3.14
     }
    ],
    "topToday": [
     {
      "symbol": "ZYDUSLIFE",
-     "chg1d": 7.33
+     "chg1d": 6.41
     },
     {
      "symbol": "GLENMARK",
-     "chg1d": 6.65
+     "chg1d": 5.31
     }
    ]
   },
   {
    "sector": "Realty",
    "stocks": 13,
-   "chg1d": 0.21,
-   "ret1w": -0.27,
-   "ret1m": 2.5,
-   "ret3m": 6.29,
-   "above50": 85,
+   "chg1d": 0.29,
+   "ret1w": -0.03,
+   "ret1m": 1.21,
+   "ret3m": 8.24,
+   "above50": 92,
    "above200": 77,
-   "avgRsi": 52.72,
-   "score": 19.1,
+   "avgRsi": 52.96,
+   "score": 22.1,
    "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "LODHA",
-     "ret1w": 5.95
+     "ret1w": 5.2
     },
     {
      "symbol": "ABREL",
-     "ret1w": 2.9
+     "ret1w": 3.69
     },
     {
      "symbol": "DLF",
-     "ret1w": 2.02
+     "ret1w": 2.35
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ANANTRAJ",
-     "ret1w": -8.66
+     "ret1w": -9.78
     },
     {
      "symbol": "PRESTIGE",
-     "ret1w": -2.77
+     "ret1w": -3.47
     },
     {
-     "symbol": "BRIGADE",
-     "ret1w": -2.47
+     "symbol": "SIGNATURE",
+     "ret1w": -2.89
     }
    ],
    "topToday": [
     {
      "symbol": "SIGNATURE",
-     "chg1d": 4.46
+     "chg1d": 3.91
     },
     {
-     "symbol": "SOBHA",
-     "chg1d": 3.15
+     "symbol": "ABREL",
+     "chg1d": 2.02
     }
    ]
   },
   {
    "sector": "Automobile and Auto Components",
    "stocks": 40,
-   "chg1d": -0.94,
-   "ret1w": 0.81,
-   "ret1m": 4.24,
-   "ret3m": 5.77,
+   "chg1d": -0.51,
+   "ret1w": 1.1,
+   "ret1m": 4.2,
+   "ret3m": 7.1,
    "above50": 75,
    "above200": 68,
-   "avgRsi": 55.18,
-   "score": 18.7,
+   "avgRsi": 55.27,
+   "score": 19.9,
    "trend": "Strong",
    "topGainers1w": [
     {
-     "symbol": "RKFORGE",
-     "ret1w": 12.75
+     "symbol": "MINDACORP",
+     "ret1w": 12.97
     },
     {
-     "symbol": "MINDACORP",
-     "ret1w": 12.42
+     "symbol": "RKFORGE",
+     "ret1w": 12.08
     },
     {
      "symbol": "ENDURANCE",
-     "ret1w": 9.27
+     "ret1w": 9.35
     }
    ],
    "topLosers1w": [
     {
      "symbol": "OLAELEC",
-     "ret1w": -11.71
+     "ret1w": -11.56
     },
     {
      "symbol": "JBMA",
-     "ret1w": -7.57
+     "ret1w": -8.19
     },
     {
-     "symbol": "TIINDIA",
-     "ret1w": -5.41
+     "symbol": "OLECTRA",
+     "ret1w": -4.3
     }
    ],
    "topToday": [
     {
      "symbol": "ATHERENERG",
-     "chg1d": 5.47
+     "chg1d": 6.09
     },
     {
      "symbol": "SONACOMS",
-     "chg1d": 2.0
+     "chg1d": 2.45
     }
    ]
   },
   {
    "sector": "Textiles",
    "stocks": 5,
-   "chg1d": 0.52,
-   "ret1w": -1.57,
-   "ret1m": 4.49,
-   "ret3m": 10.2,
+   "chg1d": 1.39,
+   "ret1w": -1.76,
+   "ret1m": 4.84,
+   "ret3m": 11.31,
    "above50": 80,
    "above200": 60,
-   "avgRsi": 55.54,
-   "score": 18.4,
+   "avgRsi": 56.16,
+   "score": 19.0,
    "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "KPRMILL",
-     "ret1w": 1.65
+     "ret1w": 1.03
+    },
+    {
+     "symbol": "WELSPUNLIV",
+     "ret1w": 0.46
     },
     {
      "symbol": "VTL",
-     "ret1w": 0.15
-    },
-    {
-     "symbol": "WELSPUNLIV",
-     "ret1w": 0.07
+     "ret1w": -1.05
     }
    ],
    "topLosers1w": [
     {
      "symbol": "TRIDENT",
-     "ret1w": -6.09
+     "ret1w": -6.02
     },
     {
      "symbol": "PAGEIND",
-     "ret1w": -3.61
+     "ret1w": -3.24
     },
     {
-     "symbol": "WELSPUNLIV",
-     "ret1w": 0.07
+     "symbol": "VTL",
+     "ret1w": -1.05
     }
    ],
    "topToday": [
     {
      "symbol": "TRIDENT",
-     "chg1d": 2.26
+     "chg1d": 2.34
     },
     {
      "symbol": "WELSPUNLIV",
-     "chg1d": 1.73
-    }
-   ]
-  },
-  {
-   "sector": "Diversified",
-   "stocks": 1,
-   "chg1d": -2.07,
-   "ret1w": 0.4,
-   "ret1m": -1.37,
-   "ret3m": -4.5,
-   "above50": 100,
-   "above200": 0,
-   "avgRsi": 54.6,
-   "score": 17.2,
-   "trend": "Strengthening",
-   "topGainers1w": [
-    {
-     "symbol": "GODREJIND",
-     "ret1w": 0.4
-    }
-   ],
-   "topLosers1w": [
-    {
-     "symbol": "GODREJIND",
-     "ret1w": 0.4
-    }
-   ],
-   "topToday": [
-    {
-     "symbol": "GODREJIND",
-     "chg1d": -2.07
+     "chg1d": 2.13
     }
    ]
   },
   {
    "sector": "Consumer Services",
    "stocks": 23,
-   "chg1d": 0.34,
-   "ret1w": 0.23,
-   "ret1m": 3.67,
-   "ret3m": 5.27,
-   "above50": 70,
+   "chg1d": 0.72,
+   "ret1w": 1.16,
+   "ret1m": 3.63,
+   "ret3m": 6.22,
+   "above50": 74,
    "above200": 70,
-   "avgRsi": 53.69,
-   "score": 14.8,
+   "avgRsi": 54.37,
+   "score": 18.7,
    "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "BLS",
-     "ret1w": 11.46
+     "ret1w": 19.65
     },
     {
      "symbol": "SWIGGY",
-     "ret1w": 7.86
+     "ret1w": 8.42
     },
     {
      "symbol": "JUBLFOOD",
-     "ret1w": 3.62
+     "ret1w": 5.42
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "MEESHO",
-     "ret1w": -4.36
+     "symbol": "CARTRADE",
+     "ret1w": -3.71
     },
     {
      "symbol": "PWL",
-     "ret1w": -3.75
+     "ret1w": -3.08
     },
     {
-     "symbol": "CARTRADE",
-     "ret1w": -3.57
+     "symbol": "INDIAMART",
+     "ret1w": -2.65
     }
    ],
    "topToday": [
     {
      "symbol": "BLS",
-     "chg1d": 11.34
+     "chg1d": 12.94
     },
     {
      "symbol": "VMM",
-     "chg1d": 7.6
+     "chg1d": 6.07
+    }
+   ]
+  },
+  {
+   "sector": "Diversified",
+   "stocks": 1,
+   "chg1d": -3.07,
+   "ret1w": 0.22,
+   "ret1m": -1.92,
+   "ret3m": -2.68,
+   "above50": 100,
+   "above200": 0,
+   "avgRsi": 53.4,
+   "score": 17.2,
+   "trend": "Strengthening",
+   "topGainers1w": [
+    {
+     "symbol": "GODREJIND",
+     "ret1w": 0.22
+    }
+   ],
+   "topLosers1w": [
+    {
+     "symbol": "GODREJIND",
+     "ret1w": 0.22
+    }
+   ],
+   "topToday": [
+    {
+     "symbol": "GODREJIND",
+     "chg1d": -3.07
     }
    ]
   },
   {
    "sector": "Fast Moving Consumer Goods",
    "stocks": 28,
-   "chg1d": -0.33,
-   "ret1w": -1.57,
-   "ret1m": 1.27,
-   "ret3m": 4.14,
+   "chg1d": -0.31,
+   "ret1w": -1.15,
+   "ret1m": 1.46,
+   "ret3m": 4.92,
    "above50": 71,
    "above200": 46,
-   "avgRsi": 49.73,
-   "score": 8.6,
+   "avgRsi": 50.53,
+   "score": 10.0,
    "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "AVANTIFEED",
-     "ret1w": 6.57
-    },
-    {
-     "symbol": "LTFOODS",
-     "ret1w": 5.85
+     "ret1w": 6.13
     },
     {
      "symbol": "DOMS",
-     "ret1w": 3.68
+     "ret1w": 5.88
+    },
+    {
+     "symbol": "LTFOODS",
+     "ret1w": 4.12
     }
    ],
    "topLosers1w": [
     {
      "symbol": "PATANJALI",
-     "ret1w": -21.05
+     "ret1w": -20.42
     },
     {
      "symbol": "CUPID",
-     "ret1w": -8.01
+     "ret1w": -8.33
     },
     {
-     "symbol": "RADICO",
-     "ret1w": -6.39
+     "symbol": "BALRAMCHIN",
+     "ret1w": -6.16
     }
    ],
    "topToday": [
     {
      "symbol": "HONASA",
-     "chg1d": 6.25
+     "chg1d": 5.87
     },
     {
      "symbol": "VBL",
-     "chg1d": 2.8
+     "chg1d": 3.89
     }
    ]
   },
   {
    "sector": "Chemicals",
    "stocks": 26,
-   "chg1d": 0.18,
-   "ret1w": -1.41,
-   "ret1m": 2.21,
-   "ret3m": -3.06,
-   "above50": 62,
+   "chg1d": 0.61,
+   "ret1w": -1.11,
+   "ret1m": 2.53,
+   "ret3m": -0.47,
+   "above50": 65,
    "above200": 46,
-   "avgRsi": 51.98,
-   "score": 2.7,
-   "trend": "Weakening",
+   "avgRsi": 52.61,
+   "score": 6.1,
+   "trend": "Strong",
    "topGainers1w": [
     {
      "symbol": "PARADEEP",
-     "ret1w": 9.53
+     "ret1w": 10.65
     },
     {
-     "symbol": "SWANCORP",
-     "ret1w": 6.44
+     "symbol": "NAVINFLUOR",
+     "ret1w": 4.45
     },
     {
-     "symbol": "AETHER",
-     "ret1w": 3.36
+     "symbol": "SUMICHEM",
+     "ret1w": 4.08
     }
    ],
    "topLosers1w": [
     {
      "symbol": "PIIND",
-     "ret1w": -16.6
+     "ret1w": -16.09
     },
     {
      "symbol": "UPL",
-     "ret1w": -7.71
+     "ret1w": -7.55
     },
     {
      "symbol": "PCBL",
-     "ret1w": -6.65
+     "ret1w": -7.48
     }
    ],
    "topToday": [
     {
      "symbol": "SUMICHEM",
-     "chg1d": 5.32
+     "chg1d": 5.52
     },
     {
-     "symbol": "PARADEEP",
-     "chg1d": 5.14
-    }
-   ]
-  },
-  {
-   "sector": "Information Technology",
-   "stocks": 25,
-   "chg1d": -1.21,
-   "ret1w": -4.69,
-   "ret1m": 3.0,
-   "ret3m": 7.14,
-   "above50": 56,
-   "above200": 56,
-   "avgRsi": 48.5,
-   "score": -0.4,
-   "trend": "Weakening",
-   "topGainers1w": [
-    {
-     "symbol": "CYIENT",
-     "ret1w": 2.28
-    },
-    {
-     "symbol": "COFORGE",
-     "ret1w": 1.25
-    },
-    {
-     "symbol": "NETWEB",
-     "ret1w": 0.06
-    }
-   ],
-   "topLosers1w": [
-    {
-     "symbol": "AFFLE",
-     "ret1w": -10.44
-    },
-    {
-     "symbol": "INTELLECT",
-     "ret1w": -10.32
-    },
-    {
-     "symbol": "INFY",
-     "ret1w": -10.12
-    }
-   ],
-   "topToday": [
-    {
-     "symbol": "KPITTECH",
-     "chg1d": 3.76
-    },
-    {
-     "symbol": "TATAELXSI",
-     "chg1d": 1.03
+     "symbol": "AETHER",
+     "chg1d": 3.73
     }
    ]
   },
   {
    "sector": "Consumer Durables",
    "stocks": 16,
-   "chg1d": -0.65,
-   "ret1w": -0.9,
-   "ret1m": -1.51,
-   "ret3m": -0.93,
+   "chg1d": -0.02,
+   "ret1w": 0.04,
+   "ret1m": -1.11,
+   "ret3m": 0.7,
    "above50": 56,
    "above200": 44,
-   "avgRsi": 46.89,
-   "score": -1.4,
-   "trend": "Weakening",
+   "avgRsi": 47.69,
+   "score": 1.7,
+   "trend": "Strengthening",
    "topGainers1w": [
     {
      "symbol": "CROMPTON",
-     "ret1w": 8.53
+     "ret1w": 8.74
+    },
+    {
+     "symbol": "PGEL",
+     "ret1w": 2.58
     },
     {
      "symbol": "LGEINDIA",
-     "ret1w": 2.5
-    },
-    {
-     "symbol": "WHIRLPOOL",
-     "ret1w": 0.35
+     "ret1w": 2.44
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "KAJARIACER",
-     "ret1w": -4.25
-    },
-    {
      "symbol": "AMBER",
-     "ret1w": -4.07
+     "ret1w": -3.72
     },
     {
-     "symbol": "HAVELLS",
-     "ret1w": -3.93
+     "symbol": "TITAN",
+     "ret1w": -2.47
+    },
+    {
+     "symbol": "KAJARIACER",
+     "ret1w": -2.23
     }
    ],
    "topToday": [
     {
-     "symbol": "CROMPTON",
-     "chg1d": 2.44
+     "symbol": "THANGAMAYL",
+     "chg1d": 3.3
     },
     {
-     "symbol": "THANGAMAYL",
-     "chg1d": 1.44
+     "symbol": "CROMPTON",
+     "chg1d": 2.64
     }
    ]
   },
   {
-   "sector": "Financial Services",
-   "stocks": 98,
-   "chg1d": -0.19,
-   "ret1w": -1.39,
-   "ret1m": -3.0,
-   "ret3m": -1.73,
-   "above50": 50,
-   "above200": 46,
-   "avgRsi": 47.08,
-   "score": -6.6,
+   "sector": "Information Technology",
+   "stocks": 25,
+   "chg1d": -0.78,
+   "ret1w": -4.22,
+   "ret1m": 2.97,
+   "ret3m": 6.59,
+   "above50": 52,
+   "above200": 52,
+   "avgRsi": 48.06,
+   "score": -1.4,
    "trend": "Weakening",
    "topGainers1w": [
     {
-     "symbol": "POONAWALLA",
-     "ret1w": 8.15
+     "symbol": "CYIENT",
+     "ret1w": 2.52
     },
     {
-     "symbol": "MFSL",
-     "ret1w": 4.21
+     "symbol": "COFORGE",
+     "ret1w": 1.03
     },
     {
-     "symbol": "HDFCLIFE",
-     "ret1w": 4.07
+     "symbol": "NETWEB",
+     "ret1w": 0.13
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "MAHABANK",
-     "ret1w": -10.9
+     "symbol": "INFY",
+     "ret1w": -10.81
     },
     {
-     "symbol": "CENTRALBK",
-     "ret1w": -9.22
+     "symbol": "INTELLECT",
+     "ret1w": -10.27
     },
     {
-     "symbol": "CUB",
-     "ret1w": -7.44
+     "symbol": "BBOX",
+     "ret1w": -8.93
     }
    ],
    "topToday": [
     {
-     "symbol": "MOTILALOFS",
-     "chg1d": 4.68
+     "symbol": "TATAELXSI",
+     "chg1d": 3.82
     },
     {
-     "symbol": "ANANDRATHI",
-     "chg1d": 4.07
+     "symbol": "KPITTECH",
+     "chg1d": 3.33
     }
    ]
   },
   {
    "sector": "Capital Goods",
    "stocks": 69,
-   "chg1d": 0.65,
-   "ret1w": -1.27,
-   "ret1m": 0.89,
-   "ret3m": -4.81,
-   "above50": 41,
+   "chg1d": 1.06,
+   "ret1w": -0.74,
+   "ret1m": 1.62,
+   "ret3m": -3.38,
+   "above50": 45,
    "above200": 35,
-   "avgRsi": 47.97,
-   "score": -7.7,
+   "avgRsi": 48.7,
+   "score": -3.5,
    "trend": "Weakening",
    "topGainers1w": [
     {
      "symbol": "INOXINDIA",
-     "ret1w": 14.83
+     "ret1w": 16.63
     },
     {
      "symbol": "DATAPATTNS",
-     "ret1w": 10.09
+     "ret1w": 10.49
     },
     {
-     "symbol": "PTCIL",
-     "ret1w": 7.06
+     "symbol": "KIRLOSBROS",
+     "ret1w": 7.72
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "SCHNEIDER",
-     "ret1w": -10.01
-    },
-    {
      "symbol": "ZENTEC",
-     "ret1w": -9.22
+     "ret1w": -8.95
     },
     {
-     "symbol": "TDPOWERSYS",
-     "ret1w": -8.2
+     "symbol": "SCHNEIDER",
+     "ret1w": -8.63
+    },
+    {
+     "symbol": "FINCABLES",
+     "ret1w": -8.18
     }
    ],
    "topToday": [
     {
      "symbol": "INOXINDIA",
-     "chg1d": 10.93
+     "chg1d": 12.67
     },
     {
-     "symbol": "APARINDS",
-     "chg1d": 5.28
+     "symbol": "KIRLOSBROS",
+     "chg1d": 7.33
+    }
+   ]
+  },
+  {
+   "sector": "Financial Services",
+   "stocks": 98,
+   "chg1d": -0.1,
+   "ret1w": -1.55,
+   "ret1m": -3.31,
+   "ret3m": -1.19,
+   "above50": 50,
+   "above200": 45,
+   "avgRsi": 46.73,
+   "score": -7.0,
+   "trend": "Weakening",
+   "topGainers1w": [
+    {
+     "symbol": "POONAWALLA",
+     "ret1w": 6.77
+    },
+    {
+     "symbol": "HDFCLIFE",
+     "ret1w": 4.0
+    },
+    {
+     "symbol": "CRISIL",
+     "ret1w": 3.71
+    }
+   ],
+   "topLosers1w": [
+    {
+     "symbol": "MAHABANK",
+     "ret1w": -11.27
+    },
+    {
+     "symbol": "CENTRALBK",
+     "ret1w": -9.64
+    },
+    {
+     "symbol": "CANBK",
+     "ret1w": -7.66
+    }
+   ],
+   "topToday": [
+    {
+     "symbol": "ANANDRATHI",
+     "chg1d": 4.03
+    },
+    {
+     "symbol": "CRISIL",
+     "chg1d": 3.58
     }
    ]
   },
   {
    "sector": "Oil Gas & Consumable Fuels",
    "stocks": 19,
-   "chg1d": -0.02,
-   "ret1w": -2.07,
-   "ret1m": -2.69,
-   "ret3m": -1.63,
+   "chg1d": 0.34,
+   "ret1w": -1.95,
+   "ret1m": -2.42,
+   "ret3m": -1.45,
    "above50": 42,
    "above200": 44,
-   "avgRsi": 44.07,
-   "score": -10.8,
+   "avgRsi": 44.35,
+   "score": -10.2,
    "trend": "Weakening",
    "topGainers1w": [
     {
      "symbol": "MGL",
-     "ret1w": 5.13
+     "ret1w": 4.92
     },
     {
      "symbol": "HINDPETRO",
-     "ret1w": 1.05
+     "ret1w": 1.55
     },
     {
-     "symbol": "AEGISVOPAK",
-     "ret1w": 0.92
+     "symbol": "AEGISLOG",
+     "ret1w": 1.01
     }
    ],
    "topLosers1w": [
     {
      "symbol": "GAIL",
-     "ret1w": -7.39
+     "ret1w": -7.14
     },
     {
      "symbol": "MRPL",
-     "ret1w": -5.56
+     "ret1w": -5.54
     },
     {
      "symbol": "ATGL",
-     "ret1w": -4.26
+     "ret1w": -4.23
     }
    ],
    "topToday": [
     {
-     "symbol": "PETRONET",
-     "chg1d": 2.36
+     "symbol": "AEGISLOG",
+     "chg1d": 3.44
     },
     {
-     "symbol": "MRPL",
-     "chg1d": 1.81
+     "symbol": "PETRONET",
+     "chg1d": 2.82
     }
    ]
   },
   {
    "sector": "Services",
    "stocks": 14,
-   "chg1d": -0.03,
-   "ret1w": -3.06,
-   "ret1m": -2.79,
-   "ret3m": 0.73,
-   "above50": 43,
+   "chg1d": 0.21,
+   "ret1w": -1.83,
+   "ret1m": -2.5,
+   "ret3m": 1.5,
+   "above50": 36,
    "above200": 62,
-   "avgRsi": 45.9,
-   "score": -11.3,
+   "avgRsi": 46.66,
+   "score": -11.0,
    "trend": "Weakening",
    "topGainers1w": [
     {
      "symbol": "CMPDI",
-     "ret1w": 4.63
+     "ret1w": 9.74
     },
     {
      "symbol": "DELHIVERY",
-     "ret1w": 1.77
+     "ret1w": 2.4
     },
     {
      "symbol": "INDIGO",
-     "ret1w": 0.53
+     "ret1w": 0.81
     }
    ],
    "topLosers1w": [
     {
      "symbol": "SCI",
-     "ret1w": -14.52
+     "ret1w": -15.27
+    },
+    {
+     "symbol": "MMTC",
+     "ret1w": -6.34
     },
     {
      "symbol": "GESHIP",
-     "ret1w": -9.92
-    },
-    {
-     "symbol": "GMRAIRPORT",
-     "ret1w": -5.86
+     "ret1w": -5.38
     }
    ],
    "topToday": [
     {
      "symbol": "CMPDI",
-     "chg1d": 3.25
+     "chg1d": 5.72
     },
     {
      "symbol": "IGIL",
-     "chg1d": 1.92
+     "chg1d": 3.46
     }
    ]
   },
   {
    "sector": "Media Entertainment & Publication",
    "stocks": 4,
-   "chg1d": 0.32,
-   "ret1w": -0.08,
-   "ret1m": -6.07,
-   "ret3m": 8.37,
+   "chg1d": -0.58,
+   "ret1w": -0.04,
+   "ret1m": -7.33,
+   "ret3m": 7.49,
    "above50": 25,
    "above200": 50,
-   "avgRsi": 47.23,
-   "score": -12.0,
+   "avgRsi": 46.67,
+   "score": -13.7,
    "trend": "Weak",
    "topGainers1w": [
     {
-     "symbol": "PVRINOX",
-     "ret1w": 3.96
+     "symbol": "PFOCUS",
+     "ret1w": 4.8
     },
     {
-     "symbol": "PFOCUS",
-     "ret1w": 3.48
+     "symbol": "PVRINOX",
+     "ret1w": 3.76
     },
     {
      "symbol": "SUNTV",
-     "ret1w": -3.46
+     "ret1w": -3.79
     }
    ],
    "topLosers1w": [
     {
      "symbol": "ZEEL",
-     "ret1w": -4.3
+     "ret1w": -4.91
     },
     {
      "symbol": "SUNTV",
-     "ret1w": -3.46
+     "ret1w": -3.79
     },
     {
-     "symbol": "PFOCUS",
-     "ret1w": 3.48
+     "symbol": "PVRINOX",
+     "ret1w": 3.76
     }
    ],
    "topToday": [
     {
      "symbol": "PVRINOX",
-     "chg1d": 1.25
+     "chg1d": 1.06
     },
     {
      "symbol": "SUNTV",
-     "chg1d": 0.98
+     "chg1d": 0.63
     }
    ]
   },
   {
    "sector": "Power",
    "stocks": 19,
-   "chg1d": -0.47,
-   "ret1w": -1.16,
-   "ret1m": -5.18,
-   "ret3m": -7.82,
+   "chg1d": -0.18,
+   "ret1w": -1.09,
+   "ret1m": -5.05,
+   "ret3m": -7.42,
    "above50": 37,
    "above200": 6,
-   "avgRsi": 41.71,
-   "score": -16.6,
+   "avgRsi": 42.46,
+   "score": -16.1,
    "trend": "Weakening",
    "topGainers1w": [
     {
      "symbol": "CESC",
-     "ret1w": 3.68
+     "ret1w": 6.01
     },
     {
      "symbol": "JSWENERGY",
-     "ret1w": 3.44
+     "ret1w": 3.49
     },
     {
      "symbol": "ACMESOLAR",
-     "ret1w": 2.33
+     "ret1w": 2.06
     }
    ],
    "topLosers1w": [
     {
      "symbol": "JPPOWER",
-     "ret1w": -8.03
+     "ret1w": -9.82
     },
     {
      "symbol": "ADANIGREEN",
-     "ret1w": -5.7
+     "ret1w": -6.09
     },
     {
-     "symbol": "NLCINDIA",
-     "ret1w": -4.65
+     "symbol": "RPOWER",
+     "ret1w": -4.88
     }
    ],
    "topToday": [
     {
-     "symbol": "CLEANMAX",
-     "chg1d": 1.96
+     "symbol": "CESC",
+     "chg1d": 2.88
     },
     {
-     "symbol": "ACMESOLAR",
-     "chg1d": 0.88
+     "symbol": "CLEANMAX",
+     "chg1d": 2.1
     }
    ]
   },
   {
    "sector": "Construction",
    "stocks": 13,
-   "chg1d": 0.86,
-   "ret1w": -1.85,
-   "ret1m": -4.81,
-   "ret3m": -7.27,
+   "chg1d": 0.66,
+   "ret1w": -1.84,
+   "ret1m": -5.57,
+   "ret3m": -6.49,
    "above50": 38,
    "above200": 31,
-   "avgRsi": 44.94,
-   "score": -16.9,
+   "avgRsi": 44.56,
+   "score": -17.3,
    "trend": "Weakening",
    "topGainers1w": [
     {
-     "symbol": "IRCON",
-     "ret1w": 5.87
-    },
-    {
      "symbol": "CEMPRO",
-     "ret1w": 4.95
+     "ret1w": 6.52
     },
     {
      "symbol": "LT",
-     "ret1w": 4.16
+     "ret1w": 4.3
+    },
+    {
+     "symbol": "IRCON",
+     "ret1w": 0.57
     }
    ],
    "topLosers1w": [
     {
      "symbol": "AFCONS",
-     "ret1w": -10.83
+     "ret1w": -10.74
     },
     {
      "symbol": "KEC",
-     "ret1w": -6.76
+     "ret1w": -6.8
     },
     {
-     "symbol": "ENGINERSIN",
-     "ret1w": -6.13
+     "symbol": "IRB",
+     "ret1w": -4.55
     }
    ],
    "topToday": [
     {
      "symbol": "IRCON",
-     "chg1d": 8.12
+     "chg1d": 4.04
     },
     {
      "symbol": "KPIL",
-     "chg1d": 1.76
+     "chg1d": 2.83
     }
    ]
   },
   {
    "sector": "Construction Materials",
    "stocks": 11,
-   "chg1d": -1.31,
-   "ret1w": -3.97,
-   "ret1m": -7.07,
-   "ret3m": -5.23,
+   "chg1d": -0.72,
+   "ret1w": -3.57,
+   "ret1m": -7.13,
+   "ret3m": -3.53,
    "above50": 27,
    "above200": 27,
-   "avgRsi": 36.66,
-   "score": -26.8,
+   "avgRsi": 36.85,
+   "score": -25.2,
    "trend": "Weak",
    "topGainers1w": [
     {
-     "symbol": "GRASIM",
-     "ret1w": -0.96
-    },
-    {
-     "symbol": "ULTRACEMCO",
-     "ret1w": -1.56
-    },
-    {
      "symbol": "JKCEMENT",
-     "ret1w": -2.03
+     "ret1w": -0.71
+    },
+    {
+     "symbol": "JSWCEMENT",
+     "ret1w": -0.83
+    },
+    {
+     "symbol": "RAMCOCEM",
+     "ret1w": -0.95
     }
    ],
    "topLosers1w": [
     {
      "symbol": "INDIACEM",
-     "ret1w": -7.94
+     "ret1w": -7.95
     },
     {
      "symbol": "NUVOCO",
-     "ret1w": -7.67
+     "ret1w": -7.69
     },
     {
      "symbol": "ACC",
-     "ret1w": -6.12
+     "ret1w": -5.58
     }
    ],
    "topToday": [
     {
-     "symbol": "ULTRACEMCO",
-     "chg1d": 0.29
+     "symbol": "JSWCEMENT",
+     "chg1d": 1.02
     },
     {
-     "symbol": "JSWCEMENT",
-     "chg1d": 0.19
+     "symbol": "ULTRACEMCO",
+     "chg1d": 0.5
     }
    ]
   },
   {
    "sector": "Telecommunication",
    "stocks": 11,
-   "chg1d": -0.67,
-   "ret1w": -3.12,
-   "ret1m": -6.97,
-   "ret3m": -10.66,
-   "above50": 27,
+   "chg1d": -0.3,
+   "ret1w": -2.83,
+   "ret1m": -6.79,
+   "ret3m": -10.29,
+   "above50": 18,
    "above200": 18,
-   "avgRsi": 41.65,
-   "score": -27.7,
+   "avgRsi": 41.76,
+   "score": -30.4,
    "trend": "Weak",
    "topGainers1w": [
     {
      "symbol": "TATACOMM",
-     "ret1w": 4.15
+     "ret1w": 3.82
     },
     {
      "symbol": "BHARTIARTL",
-     "ret1w": 1.51
+     "ret1w": 1.9
     },
     {
      "symbol": "INDUSTOWER",
-     "ret1w": 1.02
+     "ret1w": 0.51
     }
    ],
    "topLosers1w": [
     {
      "symbol": "STLTECH",
-     "ret1w": -16.03
-    },
-    {
-     "symbol": "HFCL",
-     "ret1w": -6.0
+     "ret1w": -12.95
     },
     {
      "symbol": "IDEA",
-     "ret1w": -5.25
+     "ret1w": -5.5
+    },
+    {
+     "symbol": "HFCL",
+     "ret1w": -4.92
     }
    ],
    "topToday": [
     {
      "symbol": "RAILTEL",
-     "chg1d": 3.58
+     "chg1d": 4.72
     },
     {
-     "symbol": "BHARTIARTL",
-     "chg1d": 0.47
+     "symbol": "STLTECH",
+     "chg1d": 2.51
     }
    ]
   },
   {
    "sector": "Metals & Mining",
    "stocks": 20,
-   "chg1d": -0.56,
-   "ret1w": -2.44,
-   "ret1m": -6.86,
-   "ret3m": -11.58,
-   "above50": 20,
+   "chg1d": -0.33,
+   "ret1w": -2.25,
+   "ret1m": -7.0,
+   "ret3m": -10.9,
+   "above50": 15,
    "above200": 6,
-   "avgRsi": 39.26,
-   "score": -29.5,
+   "avgRsi": 39.41,
+   "score": -30.9,
    "trend": "Weak",
    "topGainers1w": [
     {
      "symbol": "SARDAEN",
-     "ret1w": 1.33
+     "ret1w": 1.39
     },
     {
      "symbol": "HINDALCO",
-     "ret1w": 0.76
+     "ret1w": 0.41
     },
     {
      "symbol": "TATASTEEL",
-     "ret1w": -0.04
+     "ret1w": -0.03
     }
    ],
    "topLosers1w": [
     {
-     "symbol": "VAML",
-     "ret1w": -5.94
+     "symbol": "GRAVITA",
+     "ret1w": -5.22
     },
     {
      "symbol": "VISL",
-     "ret1w": -5.33
+     "ret1w": -5.2
     },
     {
-     "symbol": "HINDCOPPER",
-     "ret1w": -4.74
+     "symbol": "VEDL",
+     "ret1w": -4.6
     }
    ],
    "topToday": [
     {
      "symbol": "GMDCLTD",
-     "chg1d": 1.94
+     "chg1d": 2.87
     },
     {
      "symbol": "SARDAEN",
-     "chg1d": 1.91
+     "chg1d": 1.97
     }
    ]
   }
  ],
  "indices": {
   "Nifty Bank": {
-   "value": 63558.75,
+   "value": 63579.75,
    "asOf": "2026-12-17",
-   "chg1d": 0.49,
-   "ret1w": -0.49,
-   "ret1m": 2.06,
-   "ret3m": 13.92
+   "chg1d": 0.52,
+   "ret1w": -0.45,
+   "ret1m": 2.1,
+   "ret3m": 13.95
   },
   "Nifty IT": {
-   "value": 32479.95,
+   "value": 32258.3,
    "asOf": "2026-12-17",
-   "chg1d": -1.43,
-   "ret1w": -5.84,
-   "ret1m": 2.61,
-   "ret3m": 9.9
+   "chg1d": -2.1,
+   "ret1w": -6.48,
+   "ret1m": 1.91,
+   "ret3m": 9.15
   },
   "Nifty Pharma": {
-   "value": 31254.45,
+   "value": 31231.5,
    "asOf": "2026-12-17",
-   "chg1d": 1.45,
-   "ret1w": 3.29,
-   "ret1m": 11.0,
-   "ret3m": 19.34
+   "chg1d": 1.37,
+   "ret1w": 3.21,
+   "ret1m": 10.92,
+   "ret3m": 19.26
   },
   "Nifty Auto": {
-   "value": 28365.4,
-   "asOf": "2026-12-17",
-   "chg1d": -0.61,
-   "ret1w": 0.46,
-   "ret1m": 2.15,
-   "ret3m": 6.01
-  },
-  "Nifty FMCG": {
-   "value": 48535.2,
+   "value": 28436.25,
    "asOf": "2026-12-17",
    "chg1d": -0.36,
-   "ret1w": -1.02,
-   "ret1m": 1.94,
-   "ret3m": 8.27
+   "ret1w": 0.71,
+   "ret1m": 2.4,
+   "ret3m": 6.28
+  },
+  "Nifty FMCG": {
+   "value": 48883.05,
+   "asOf": "2026-12-17",
+   "chg1d": 0.35,
+   "ret1w": -0.31,
+   "ret1m": 2.67,
+   "ret3m": 9.04
   },
   "Nifty Metal": {
-   "value": 11590.5,
+   "value": 11590.85,
    "asOf": "2026-12-17",
-   "chg1d": -0.49,
+   "chg1d": -0.48,
    "ret1w": -1.31,
    "ret1m": -7.5,
    "ret3m": -8.51
   },
   "Nifty Realty": {
-   "value": 948.65,
+   "value": 947.05,
    "asOf": "2026-12-17",
-   "chg1d": -0.11,
-   "ret1w": 1.35,
-   "ret1m": 2.39,
-   "ret3m": 16.51
+   "chg1d": -0.28,
+   "ret1w": 1.18,
+   "ret1m": 2.22,
+   "ret3m": 16.31
   },
   "Nifty Energy": {
-   "value": 36333.55,
+   "value": 36451.7,
    "asOf": "2026-12-17",
-   "chg1d": 0.45,
-   "ret1w": -1.09,
-   "ret1m": -2.27,
-   "ret3m": -2.19
+   "chg1d": 0.78,
+   "ret1w": -0.77,
+   "ret1m": -1.95,
+   "ret3m": -1.87
   },
   "Nifty PSU Bank": {
-   "value": 9331.35,
+   "value": 9284.55,
    "asOf": "2026-12-17",
-   "chg1d": 1.08,
-   "ret1w": -4.69,
-   "ret1m": -1.64,
-   "ret3m": 14.38
+   "chg1d": 0.58,
+   "ret1w": -5.16,
+   "ret1m": -2.13,
+   "ret3m": 13.8
   },
   "Nifty Infra": {
-   "value": 9314.9,
+   "value": 9336.25,
    "asOf": "2026-12-17",
-   "chg1d": -0.0,
-   "ret1w": 0.03,
-   "ret1m": -2.62,
-   "ret3m": 4.54
+   "chg1d": 0.23,
+   "ret1w": 0.26,
+   "ret1m": -2.39,
+   "ret3m": 4.78
   },
   "Nifty PSE": {
-   "value": 9489.75,
+   "value": 9497.35,
    "asOf": "2026-12-17",
-   "chg1d": 0.11,
-   "ret1w": -0.42,
-   "ret1m": 0.54,
-   "ret3m": 0.24
+   "chg1d": 0.19,
+   "ret1w": -0.34,
+   "ret1m": 0.62,
+   "ret3m": 0.32
   },
   "Nifty Consumption": {
-   "value": 12356.0,
+   "value": 12408.0,
    "asOf": "2026-12-17",
-   "chg1d": -0.23,
-   "ret1w": 0.3,
-   "ret1m": 1.76,
-   "ret3m": 9.51
+   "chg1d": 0.19,
+   "ret1w": 0.72,
+   "ret1m": 2.18,
+   "ret3m": 9.97
   },
   "Nifty MNC": {
-   "value": 30839.9,
+   "value": 30881.0,
    "asOf": "2026-12-17",
-   "chg1d": -0.75,
-   "ret1w": -0.85,
-   "ret1m": 1.49,
-   "ret3m": -0.64
+   "chg1d": -0.62,
+   "ret1w": -0.72,
+   "ret1m": 1.63,
+   "ret3m": -0.5
   },
   "Nifty Fin Services": {
-   "value": 28545.15,
+   "value": 28552.8,
    "asOf": "2026-12-17",
-   "chg1d": -0.08,
-   "ret1w": 0.07,
-   "ret1m": 1.24,
-   "ret3m": 13.83
+   "chg1d": -0.06,
+   "ret1w": 0.1,
+   "ret1m": 1.27,
+   "ret3m": 13.86
   }
  }
 }
