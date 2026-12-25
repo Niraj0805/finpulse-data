@@ -1,6 +1,6 @@
 {
-"generatedAt": "2026-12-25T14:26+05:30",
-"count": 499,
+"generatedAt": "2026-12-25T22:52+05:30",
+"count": 498,
 "symbols": {
 "360ONE": {
 "close": 1233.7,
@@ -3957,38 +3957,6 @@
 "pctFromHi52": -10.7,
 "setup": [],
 "industry": "Financial Services"
-},
-"CIPLA": {
-"close": 1536.6,
-"asOf": "2026-12-24",
-"chg1d": -1.78,
-"ret1w": 1.06,
-"ret1m": 7.21,
-"ret3m": 11.02,
-"ret6m": 7.22,
-"ret1y": 3.48,
-"rsi": 58.9,
-"macd": 33.76,
-"macdSignal": 32.46,
-"macdState": "above signal",
-"dma20": 1498.5,
-"dma50": 1426.5,
-"dma200": 1379.3,
-"trend": "Uptrend",
-"atr": 38.06,
-"atrPct": 2.48,
-"volRatio": 0.93,
-"avgTradedValueCr": 304.1,
-"support": [
-1401.1,
-1381.3
-],
-"resistance": [],
-"hi52": 1594.9,
-"lo52": 1154.9,
-"pctFromHi52": -3.7,
-"setup": [],
-"industry": "Healthcare"
 },
 "CUB": {
 "close": 196.85,

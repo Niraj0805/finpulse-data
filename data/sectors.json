@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-25T14:26+05:30",
- "universe": 499,
+ "generatedAt": "2026-12-25T22:52+05:30",
+ "universe": 498,
  "method": "equal-weighted across Nifty 500 constituents by NSE industry",
  "sectors": [
   {
    "sector": "Healthcare",
-   "stocks": 44,
-   "chg1d": -0.45,
-   "ret1w": 0.41,
-   "ret1m": 6.06,
-   "ret3m": 9.27,
+   "stocks": 43,
+   "chg1d": -0.42,
+   "ret1w": 0.4,
+   "ret1m": 6.03,
+   "ret3m": 9.23,
    "above50": 84,
    "above200": 84,
-   "avgRsi": 57.06,
-   "score": 25.1,
+   "avgRsi": 57.02,
+   "score": 25.0,
    "trend": "Strong",
    "topGainers1w": [
     {
