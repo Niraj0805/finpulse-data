@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:56+05:30",
+ "generatedAt": "2026-12-25T14:26+05:30",
  "universe": 499,
  "method": "equal-weighted across Nifty 500 constituents by NSE industry",
  "sectors": [
@@ -190,16 +190,20 @@
   {
    "sector": "Realty",
    "stocks": 13,
-   "chg1d": -1.53,
-   "ret1w": -3.39,
-   "ret1m": -3.14,
-   "ret3m": 0.71,
+   "chg1d": -1.68,
+   "ret1w": -3.36,
+   "ret1m": -3.06,
+   "ret3m": 0.67,
    "above50": 69,
    "above200": 54,
-   "avgRsi": 45.27,
-   "score": -2.0,
+   "avgRsi": 45.29,
+   "score": -1.8,
    "trend": "Weakening",
    "topGainers1w": [
+    {
+     "symbol": "EMBASSY",
+     "ret1w": 0.47
+    },
     {
      "symbol": "ANANTRAJ",
      "ret1w": 0.41
@@ -207,10 +211,6 @@
     {
      "symbol": "ABREL",
      "ret1w": 0.1
-    },
-    {
-     "symbol": "BIRET",
-     "ret1w": -0.05
     }
    ],
    "topLosers1w": [
@@ -229,12 +229,12 @@
    ],
    "topToday": [
     {
-     "symbol": "EMBASSY",
-     "chg1d": 1.84
+     "symbol": "BIRET",
+     "chg1d": 0.24
     },
     {
-     "symbol": "BIRET",
-     "chg1d": 0.1
+     "symbol": "PHOENIXLTD",
+     "chg1d": -0.13
     }
    ]
   },

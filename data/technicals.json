@@ -1,5 +1,5 @@
 {
-"generatedAt": "2026-12-24T22:56+05:30",
+"generatedAt": "2026-12-25T14:26+05:30",
 "count": 499,
 "symbols": {
 "360ONE": {
@@ -21,7 +21,7 @@
 "trend": "Uptrend",
 "atr": 34.92,
 "atrPct": 2.83,
-"volRatio": 0.65,
+"volRatio": 0.64,
 "avgTradedValueCr": 101.6,
 "support": [
 1191.5,
@@ -230,7 +230,7 @@
 "trend": "Downtrend",
 "atr": 20.72,
 "atrPct": 2.18,
-"volRatio": 0.39,
+"volRatio": 0.38,
 "avgTradedValueCr": 207.8,
 "support": [
 927.8,
@@ -574,7 +574,7 @@
 "atr": 35.59,
 "atrPct": 3.32,
 "volRatio": 1.16,
-"avgTradedValueCr": 502.5,
+"avgTradedValueCr": 502.3,
 "support": [],
 "resistance": [
 1337.9,
@@ -608,8 +608,8 @@
 "trend": "Sideways",
 "atr": 38.01,
 "atrPct": 2.11,
-"volRatio": 0.84,
-"avgTradedValueCr": 514.4,
+"volRatio": 0.83,
+"avgTradedValueCr": 514.0,
 "support": [
 1687.9,
 1674.2
@@ -643,8 +643,8 @@
 "trend": "Downtrend",
 "atr": 5.23,
 "atrPct": 2.74,
-"volRatio": 1.24,
-"avgTradedValueCr": 625.1,
+"volRatio": 1.23,
+"avgTradedValueCr": 624.9,
 "support": [
 182.9,
 180.2
@@ -678,7 +678,7 @@
 "trend": "Downtrend",
 "atr": 14.92,
 "atrPct": 3.04,
-"volRatio": 6.99,
+"volRatio": 7.0,
 "avgTradedValueCr": 30.0,
 "support": [],
 "resistance": [
@@ -1162,7 +1162,7 @@
 "atr": 206.75,
 "atrPct": 3.26,
 "volRatio": 0.77,
-"avgTradedValueCr": 115.1,
+"avgTradedValueCr": 115.0,
 "support": [
 6000.0,
 5855.5
@@ -1196,7 +1196,7 @@
 "trend": "Downtrend",
 "atr": 9.65,
 "atrPct": 2.94,
-"volRatio": 1.51,
+"volRatio": 1.5,
 "avgTradedValueCr": 95.1,
 "support": [],
 "resistance": [
@@ -1399,8 +1399,8 @@
 "trend": "Sideways",
 "atr": 644.36,
 "atrPct": 4.31,
-"volRatio": 0.43,
-"avgTradedValueCr": 312.1,
+"volRatio": 0.42,
+"avgTradedValueCr": 312.0,
 "support": [
 14582.0,
 13851.0
@@ -1434,8 +1434,8 @@
 "trend": "Uptrend",
 "atr": 161.21,
 "atrPct": 1.7,
-"volRatio": 0.8,
-"avgTradedValueCr": 324.0,
+"volRatio": 0.78,
+"avgTradedValueCr": 323.8,
 "support": [
 8975.5,
 8733.8
@@ -1567,7 +1567,7 @@
 "trend": "Downtrend",
 "atr": 3.05,
 "atrPct": 2.17,
-"volRatio": 0.5,
+"volRatio": 0.49,
 "avgTradedValueCr": 325.4,
 "support": [
 139.2
@@ -1909,8 +1909,8 @@
 "trend": "Uptrend",
 "atr": 25.5,
 "atrPct": 1.83,
-"volRatio": 0.74,
-"avgTradedValueCr": 847.9,
+"volRatio": 0.72,
+"avgTradedValueCr": 847.1,
 "support": [
 1219.9,
 1210.6
@@ -2048,7 +2048,7 @@
 "atr": 126.39,
 "atrPct": 2.97,
 "volRatio": 0.41,
-"avgTradedValueCr": 1517.5,
+"avgTradedValueCr": 1517.3,
 "support": [
 3923.0,
 3694.0
@@ -2114,8 +2114,8 @@
 "trend": "Uptrend",
 "atr": 28.07,
 "atrPct": 2.61,
-"volRatio": 0.52,
-"avgTradedValueCr": 685.4,
+"volRatio": 0.51,
+"avgTradedValueCr": 684.8,
 "support": [
 1070.8,
 1050.1
@@ -2358,8 +2358,8 @@
 "trend": "Uptrend",
 "atr": 8.43,
 "atrPct": 2.86,
-"volRatio": 0.29,
-"avgTradedValueCr": 342.1,
+"volRatio": 0.28,
+"avgTradedValueCr": 342.0,
 "support": [
 272.9,
 238.4
@@ -2425,7 +2425,7 @@
 "atr": 4.74,
 "atrPct": 5.36,
 "volRatio": 0.49,
-"avgTradedValueCr": 370.5,
+"avgTradedValueCr": 370.4,
 "support": [
 81.3,
 79.2
@@ -2623,8 +2623,8 @@
 "trend": "Sideways",
 "atr": 9.4,
 "atrPct": 2.28,
-"volRatio": 1.45,
-"avgTradedValueCr": 538.2,
+"volRatio": 1.44,
+"avgTradedValueCr": 537.8,
 "support": [
 405.5,
 402.9
@@ -2658,8 +2658,8 @@
 "trend": "Sideways",
 "atr": 58.04,
 "atrPct": 3.15,
-"volRatio": 0.31,
-"avgTradedValueCr": 321.6,
+"volRatio": 0.3,
+"avgTradedValueCr": 321.4,
 "support": [
 1773.2,
 1682.3
@@ -2693,8 +2693,8 @@
 "trend": "Uptrend",
 "atr": 11.65,
 "atrPct": 2.58,
-"volRatio": 0.96,
-"avgTradedValueCr": 344.2,
+"volRatio": 0.95,
+"avgTradedValueCr": 344.1,
 "support": [
 421.3,
 409.0
@@ -2728,8 +2728,8 @@
 "trend": "Downtrend",
 "atr": 6.37,
 "atrPct": 2.18,
-"volRatio": 0.68,
-"avgTradedValueCr": 162.5,
+"volRatio": 0.67,
+"avgTradedValueCr": 162.4,
 "support": [
 288.1,
 288.0
@@ -2763,8 +2763,8 @@
 "trend": "Sideways",
 "atr": 41.22,
 "atrPct": 2.12,
-"volRatio": 1.05,
-"avgTradedValueCr": 1294.3,
+"volRatio": 1.03,
+"avgTradedValueCr": 1292.8,
 "support": [
 1901.3,
 1813.0
@@ -2867,7 +2867,7 @@
 "atr": 10.84,
 "atrPct": 2.59,
 "volRatio": 0.74,
-"avgTradedValueCr": 199.5,
+"avgTradedValueCr": 199.4,
 "support": [
 408.6,
 370.5
@@ -2969,7 +2969,7 @@
 "trend": "Sideways",
 "atr": 54.69,
 "atrPct": 3.39,
-"volRatio": 0.85,
+"volRatio": 0.84,
 "avgTradedValueCr": 54.3,
 "support": [
 1601.3,
@@ -3004,8 +3004,8 @@
 "trend": "Uptrend",
 "atr": 135.04,
 "atrPct": 4.66,
-"volRatio": 3.33,
-"avgTradedValueCr": 534.8,
+"volRatio": 3.32,
+"avgTradedValueCr": 534.7,
 "support": [
 2422.2,
 2418.5
@@ -3106,8 +3106,8 @@
 "trend": "Downtrend",
 "atr": 96.48,
 "atrPct": 2.06,
-"volRatio": 0.37,
-"avgTradedValueCr": 163.8,
+"volRatio": 0.36,
+"avgTradedValueCr": 163.7,
 "support": [
 4673.2,
 4499.9
@@ -3123,26 +3123,26 @@
 "industry": "Fast Moving Consumer Goods"
 },
 "BIRET": {
-"close": 316.72,
-"asOf": "2026-12-23",
-"chg1d": 0.1,
-"ret1w": -0.05,
-"ret1m": -1.0,
-"ret3m": -4.9,
-"ret6m": 1.78,
-"ret1y": 2.4,
-"rsi": 49.8,
-"macd": 0.03,
-"macdSignal": -0.11,
+"close": 317.48,
+"asOf": "2026-12-24",
+"chg1d": 0.24,
+"ret1w": -0.35,
+"ret1m": -0.69,
+"ret3m": -4.64,
+"ret6m": 2.13,
+"ret1y": 1.86,
+"rsi": 51.9,
+"macd": 0.08,
+"macdSignal": -0.07,
 "macdState": "above signal",
-"dma20": 316.6,
+"dma20": 316.5,
 "dma50": 314.9,
-"dma200": 319.7,
+"dma200": 319.6,
 "trend": "Sideways",
-"atr": 2.96,
+"atr": 2.94,
 "atrPct": 0.93,
-"volRatio": 0.3,
-"avgTradedValueCr": 13.6,
+"volRatio": 1.53,
+"avgTradedValueCr": 14.2,
 "support": [
 315.2,
 313.9
@@ -3153,7 +3153,7 @@
 ],
 "hi52": 356.9,
 "lo52": 294.7,
-"pctFromHi52": -11.3,
+"pctFromHi52": -11.0,
 "setup": [],
 "industry": "Realty"
 },
@@ -3247,7 +3247,7 @@
 "atr": 20.02,
 "atrPct": 2.57,
 "volRatio": 0.65,
-"avgTradedValueCr": 224.0,
+"avgTradedValueCr": 223.9,
 "support": [
 772.2,
 771.0
@@ -3977,8 +3977,8 @@
 "trend": "Uptrend",
 "atr": 38.06,
 "atrPct": 2.48,
-"volRatio": 0.94,
-"avgTradedValueCr": 304.3,
+"volRatio": 0.93,
+"avgTradedValueCr": 304.1,
 "support": [
 1401.1,
 1381.3
@@ -4009,8 +4009,8 @@
 "trend": "Sideways",
 "atr": 9.45,
 "atrPct": 4.8,
-"volRatio": 0.42,
-"avgTradedValueCr": 173.8,
+"volRatio": 0.41,
+"avgTradedValueCr": 173.7,
 "support": [],
 "resistance": [
 233.7,
@@ -4108,8 +4108,8 @@
 "trend": "Downtrend",
 "atr": 5.17,
 "atrPct": 1.35,
-"volRatio": 0.53,
-"avgTradedValueCr": 281.2,
+"volRatio": 0.52,
+"avgTradedValueCr": 281.0,
 "support": [
 382.7,
 381.0
@@ -4176,7 +4176,7 @@
 "atr": 69.57,
 "atrPct": 3.19,
 "volRatio": 0.48,
-"avgTradedValueCr": 834.0,
+"avgTradedValueCr": 833.9,
 "support": [
 1977.1,
 1945.6
@@ -4243,7 +4243,7 @@
 "trend": "Downtrend",
 "atr": 38.92,
 "atrPct": 2.44,
-"volRatio": 1.43,
+"volRatio": 1.42,
 "avgTradedValueCr": 57.5,
 "support": [
 1553.1
@@ -4378,8 +4378,8 @@
 "trend": "Sideways",
 "atr": 73.16,
 "atrPct": 3.53,
-"volRatio": 1.87,
-"avgTradedValueCr": 54.8,
+"volRatio": 1.85,
+"avgTradedValueCr": 54.7,
 "support": [
 1955.0,
 1910.0
@@ -4481,7 +4481,7 @@
 "trend": "Sideways",
 "atr": 8.73,
 "atrPct": 4.04,
-"volRatio": 0.31,
+"volRatio": 0.3,
 "avgTradedValueCr": 214.3,
 "support": [
 205.5,
@@ -4619,8 +4619,8 @@
 "trend": "Uptrend",
 "atr": 18.03,
 "atrPct": 2.31,
-"volRatio": 0.44,
-"avgTradedValueCr": 186.1,
+"volRatio": 0.43,
+"avgTradedValueCr": 186.0,
 "support": [
 770.3,
 651.3
@@ -4934,8 +4934,8 @@
 "trend": "Uptrend",
 "atr": 278.71,
 "atrPct": 2.16,
-"volRatio": 0.73,
-"avgTradedValueCr": 680.1,
+"volRatio": 0.72,
+"avgTradedValueCr": 679.8,
 "support": [
 12333.0,
 9078.0
@@ -4969,7 +4969,7 @@
 "atr": 407.07,
 "atrPct": 3.29,
 "volRatio": 0.91,
-"avgTradedValueCr": 461.3,
+"avgTradedValueCr": 461.2,
 "support": [
 12222.0,
 10932.0
@@ -5124,29 +5124,29 @@
 "industry": "Consumer Services"
 },
 "EMBASSY": {
-"close": 427.95,
-"asOf": "2026-12-23",
-"chg1d": 1.84,
-"ret1w": -0.25,
-"ret1m": 1.9,
-"ret3m": -0.82,
-"ret6m": 3.6,
-"ret1y": 5.08,
-"rsi": 55.4,
-"macd": 1.06,
-"macdSignal": 1.48,
+"close": 426.69,
+"asOf": "2026-12-24",
+"chg1d": -0.29,
+"ret1w": 0.47,
+"ret1m": 2.66,
+"ret3m": -1.56,
+"ret6m": 2.65,
+"ret1y": 5.91,
+"rsi": 53.6,
+"macd": 1.12,
+"macdSignal": 1.41,
 "macdState": "below signal",
-"dma20": 424.8,
+"dma20": 425.0,
 "dma50": 420.9,
-"dma200": 420.8,
-"trend": "Uptrend",
-"atr": 5.52,
-"atrPct": 1.29,
-"volRatio": 0.44,
-"avgTradedValueCr": 26.0,
+"dma200": 420.9,
+"trend": "Sideways",
+"atr": 5.88,
+"atrPct": 1.38,
+"volRatio": 0.72,
+"avgTradedValueCr": 26.1,
 "support": [
-427.6,
-426.4
+426.4,
+424.8
 ],
 "resistance": [
 431.3,
@@ -5154,8 +5154,10 @@
 ],
 "hi52": 445.5,
 "lo52": 391.4,
-"pctFromHi52": -3.9,
-"setup": [],
+"pctFromHi52": -4.2,
+"setup": [
+"death cross"
+],
 "industry": "Realty"
 },
 "EICHERMOT": {
@@ -5177,8 +5179,8 @@
 "trend": "Uptrend",
 "atr": 149.61,
 "atrPct": 1.79,
-"volRatio": 0.41,
-"avgTradedValueCr": 363.4,
+"volRatio": 0.4,
+"avgTradedValueCr": 363.3,
 "support": [
 7890.5,
 7507.5
@@ -5420,7 +5422,7 @@
 "trend": "Uptrend",
 "atr": 12.66,
 "atrPct": 3.79,
-"volRatio": 3.45,
+"volRatio": 3.46,
 "avgTradedValueCr": 146.7,
 "support": [
 295.5,
@@ -5487,8 +5489,8 @@
 "trend": "Uptrend",
 "atr": 9.97,
 "atrPct": 2.45,
-"volRatio": 0.49,
-"avgTradedValueCr": 909.2,
+"volRatio": 0.48,
+"avgTradedValueCr": 908.8,
 "support": [
 356.5,
 315.8
@@ -5554,8 +5556,8 @@
 "trend": "Uptrend",
 "atr": 10.05,
 "atrPct": 2.67,
-"volRatio": 0.54,
-"avgTradedValueCr": 187.5,
+"volRatio": 0.53,
+"avgTradedValueCr": 187.4,
 "support": [
 349.3,
 329.8
@@ -5589,7 +5591,7 @@
 "atr": 7.52,
 "atrPct": 2.2,
 "volRatio": 0.29,
-"avgTradedValueCr": 264.3,
+"avgTradedValueCr": 264.2,
 "support": [
 337.6,
 329.5
@@ -5795,8 +5797,8 @@
 "trend": "Sideways",
 "atr": 24.78,
 "atrPct": 2.73,
-"volRatio": 1.09,
-"avgTradedValueCr": 167.3,
+"volRatio": 1.08,
+"avgTradedValueCr": 167.2,
 "support": [
 879.1,
 861.4
@@ -5865,8 +5867,8 @@
 "trend": "Uptrend",
 "atr": 5.04,
 "atrPct": 2.79,
-"volRatio": 0.3,
-"avgTradedValueCr": 244.8,
+"volRatio": 0.28,
+"avgTradedValueCr": 244.6,
 "support": [
 179.4,
 165.6
@@ -5900,8 +5902,8 @@
 "trend": "Downtrend",
 "atr": 136.34,
 "atrPct": 3.37,
-"volRatio": 0.81,
-"avgTradedValueCr": 274.1,
+"volRatio": 0.8,
+"avgTradedValueCr": 274.0,
 "support": [
 4025.0,
 3952.4
@@ -5935,7 +5937,7 @@
 "trend": "Downtrend",
 "atr": 2.62,
 "atrPct": 2.84,
-"volRatio": 0.59,
+"volRatio": 0.58,
 "avgTradedValueCr": 309.2,
 "support": [
 92.0,
@@ -6215,8 +6217,8 @@
 "trend": "Uptrend",
 "atr": 102.74,
 "atrPct": 3.12,
-"volRatio": 0.3,
-"avgTradedValueCr": 332.9,
+"volRatio": 0.29,
+"avgTradedValueCr": 332.8,
 "support": [
 2925.7,
 2306.3
@@ -6348,8 +6350,8 @@
 "trend": "Downtrend",
 "atr": 22.82,
 "atrPct": 2.69,
-"volRatio": 0.56,
-"avgTradedValueCr": 123.0,
+"volRatio": 0.55,
+"avgTradedValueCr": 122.9,
 "support": [
 827.6,
 772.5
@@ -6523,8 +6525,8 @@
 "trend": "Uptrend",
 "atr": 68.66,
 "atrPct": 2.2,
-"volRatio": 1.21,
-"avgTradedValueCr": 198.5,
+"volRatio": 1.19,
+"avgTradedValueCr": 198.3,
 "support": [
 3050.5,
 3009.0
@@ -6731,8 +6733,8 @@
 "trend": "Sideways",
 "atr": 49.61,
 "atrPct": 3.56,
-"volRatio": 0.45,
-"avgTradedValueCr": 516.8,
+"volRatio": 0.44,
+"avgTradedValueCr": 516.4,
 "support": [
 1369.2,
 1364.0
@@ -6837,8 +6839,8 @@
 "trend": "Uptrend",
 "atr": 14.51,
 "atrPct": 1.69,
-"volRatio": 0.64,
-"avgTradedValueCr": 2181.7,
+"volRatio": 0.62,
+"avgTradedValueCr": 2179.6,
 "support": [
 846.0,
 732.0
@@ -6871,8 +6873,8 @@
 "trend": "Sideways",
 "atr": 13.35,
 "atrPct": 2.29,
-"volRatio": 0.35,
-"avgTradedValueCr": 135.4,
+"volRatio": 0.33,
+"avgTradedValueCr": 135.3,
 "support": [
 571.0,
 567.7
@@ -6976,7 +6978,7 @@
 "trend": "Downtrend",
 "atr": 24.27,
 "atrPct": 2.38,
-"volRatio": 0.38,
+"volRatio": 0.37,
 "avgTradedValueCr": 78.2,
 "support": [
 1015.1,
@@ -7014,7 +7016,7 @@
 "atr": 148.0,
 "atrPct": 2.83,
 "volRatio": 0.33,
-"avgTradedValueCr": 397.7,
+"avgTradedValueCr": 397.6,
 "support": [
 5167.0,
 5166.0
@@ -7117,8 +7119,8 @@
 "trend": "Sideways",
 "atr": 16.67,
 "atrPct": 1.81,
-"volRatio": 0.57,
-"avgTradedValueCr": 516.1,
+"volRatio": 0.55,
+"avgTradedValueCr": 515.7,
 "support": [
 891.5,
 879.3
@@ -7152,8 +7154,8 @@
 "trend": "Uptrend",
 "atr": 153.39,
 "atrPct": 2.7,
-"volRatio": 0.54,
-"avgTradedValueCr": 671.5,
+"volRatio": 0.53,
+"avgTradedValueCr": 671.3,
 "support": [
 4707.0,
 4644.1
@@ -7219,7 +7221,7 @@
 "atr": 8.51,
 "atrPct": 2.16,
 "volRatio": 0.46,
-"avgTradedValueCr": 159.2,
+"avgTradedValueCr": 159.1,
 "support": [
 381.9,
 369.6
@@ -7253,8 +7255,8 @@
 "trend": "Sideways",
 "atr": 43.87,
 "atrPct": 2.06,
-"volRatio": 0.59,
-"avgTradedValueCr": 409.4,
+"volRatio": 0.57,
+"avgTradedValueCr": 409.0,
 "support": [
 2071.4,
 1997.1
@@ -7323,8 +7325,8 @@
 "trend": "Sideways",
 "atr": 981.43,
 "atrPct": 3.2,
-"volRatio": 0.64,
-"avgTradedValueCr": 347.4,
+"volRatio": 0.63,
+"avgTradedValueCr": 347.3,
 "support": [
 30462.7,
 30070.0
@@ -7490,8 +7492,8 @@
 "trend": "Sideways",
 "atr": 37.98,
 "atrPct": 2.08,
-"volRatio": 0.39,
-"avgTradedValueCr": 149.1,
+"volRatio": 0.38,
+"avgTradedValueCr": 149.0,
 "support": [],
 "resistance": [
 2022.2,
@@ -7524,8 +7526,8 @@
 "trend": "Uptrend",
 "atr": 26.3,
 "atrPct": 1.61,
-"volRatio": 0.71,
-"avgTradedValueCr": 1911.8,
+"volRatio": 0.69,
+"avgTradedValueCr": 1910.3,
 "support": [
 1584.9,
 1403.6
@@ -7696,8 +7698,8 @@
 "trend": "Sideways",
 "atr": 2.21,
 "atrPct": 2.75,
-"volRatio": 0.71,
-"avgTradedValueCr": 185.8,
+"volRatio": 0.7,
+"avgTradedValueCr": 185.7,
 "support": [
 78.6,
 78.5
@@ -7931,8 +7933,8 @@
 "trend": "Uptrend",
 "atr": 5.82,
 "atrPct": 1.96,
-"volRatio": 1.0,
-"avgTradedValueCr": 406.0,
+"volRatio": 0.98,
+"avgTradedValueCr": 405.7,
 "support": [
 292.2,
 275.0
@@ -8138,8 +8140,8 @@
 "trend": "Uptrend",
 "atr": 24.67,
 "atrPct": 2.8,
-"volRatio": 0.72,
-"avgTradedValueCr": 279.0,
+"volRatio": 0.7,
+"avgTradedValueCr": 278.7,
 "support": [
 713.2,
 712.5
@@ -8274,7 +8276,7 @@
 "trend": "Downtrend",
 "atr": 2.0,
 "atrPct": 2.59,
-"volRatio": 1.49,
+"volRatio": 1.48,
 "avgTradedValueCr": 76.8,
 "support": [
 77.0,
@@ -8379,8 +8381,8 @@
 "trend": "Downtrend",
 "atr": 7.36,
 "atrPct": 2.03,
-"volRatio": 0.74,
-"avgTradedValueCr": 103.6,
+"volRatio": 0.73,
+"avgTradedValueCr": 103.5,
 "support": [
 357.9,
 355.5
@@ -8414,8 +8416,8 @@
 "trend": "Sideways",
 "atr": 28.74,
 "atrPct": 2.83,
-"volRatio": 1.53,
-"avgTradedValueCr": 294.2,
+"volRatio": 1.52,
+"avgTradedValueCr": 294.1,
 "support": [
 984.0,
 963.3
@@ -8449,7 +8451,7 @@
 "trend": "Sideways",
 "atr": 36.85,
 "atrPct": 3.1,
-"volRatio": 0.74,
+"volRatio": 0.73,
 "avgTradedValueCr": 135.1,
 "support": [
 1177.4,
@@ -8484,8 +8486,8 @@
 "trend": "Sideways",
 "atr": 33.54,
 "atrPct": 3.1,
-"volRatio": 0.58,
-"avgTradedValueCr": 1264.6,
+"volRatio": 0.56,
+"avgTradedValueCr": 1263.6,
 "support": [
 1082.4,
 1072.6
@@ -8587,8 +8589,8 @@
 "trend": "Sideways",
 "atr": 136.68,
 "atrPct": 2.58,
-"volRatio": 1.63,
-"avgTradedValueCr": 506.5,
+"volRatio": 1.62,
+"avgTradedValueCr": 506.3,
 "support": [
 5064.5,
 5055.5
@@ -8967,8 +8969,8 @@
 "trend": "Uptrend",
 "atr": 25.16,
 "atrPct": 1.92,
-"volRatio": 0.56,
-"avgTradedValueCr": 227.3,
+"volRatio": 0.54,
+"avgTradedValueCr": 227.0,
 "support": [
 1293.2,
 1283.5
@@ -9177,8 +9179,8 @@
 "trend": "Downtrend",
 "atr": 26.54,
 "atrPct": 2.44,
-"volRatio": 0.8,
-"avgTradedValueCr": 76.9,
+"volRatio": 0.78,
+"avgTradedValueCr": 76.8,
 "support": [
 1084.1,
 1082.2
@@ -9212,8 +9214,8 @@
 "trend": "Downtrend",
 "atr": 3.9,
 "atrPct": 1.92,
-"volRatio": 0.77,
-"avgTradedValueCr": 218.0,
+"volRatio": 0.76,
+"avgTradedValueCr": 217.8,
 "support": [
 202.5
 ],
@@ -9422,7 +9424,7 @@
 "trend": "Downtrend",
 "atr": 118.74,
 "atrPct": 3.37,
-"volRatio": 0.49,
+"volRatio": 0.48,
 "avgTradedValueCr": 171.1,
 "support": [],
 "resistance": [
@@ -9835,8 +9837,8 @@
 "trend": "Uptrend",
 "atr": 10.12,
 "atrPct": 1.98,
-"volRatio": 0.6,
-"avgTradedValueCr": 752.4,
+"volRatio": 0.58,
+"avgTradedValueCr": 751.7,
 "support": [
 504.5,
 427.7
@@ -9905,7 +9907,7 @@
 "atr": 7.37,
 "atrPct": 2.81,
 "volRatio": 0.59,
-"avgTradedValueCr": 98.0,
+"avgTradedValueCr": 97.9,
 "support": [
 257.5,
 255.1
@@ -10008,8 +10010,8 @@
 "trend": "Uptrend",
 "atr": 17.5,
 "atrPct": 3.06,
-"volRatio": 2.02,
-"avgTradedValueCr": 161.1,
+"volRatio": 2.0,
+"avgTradedValueCr": 161.0,
 "support": [
 529.6,
 497.2
@@ -10078,7 +10080,7 @@
 "trend": "Sideways",
 "atr": 131.87,
 "atrPct": 3.21,
-"volRatio": 0.99,
+"volRatio": 0.98,
 "avgTradedValueCr": 191.0,
 "support": [
 4002.5,
@@ -10113,8 +10115,8 @@
 "trend": "Uptrend",
 "atr": 73.28,
 "atrPct": 1.74,
-"volRatio": 0.6,
-"avgTradedValueCr": 727.3,
+"volRatio": 0.58,
+"avgTradedValueCr": 726.8,
 "support": [
 4099.9,
 4080.0
@@ -10148,8 +10150,8 @@
 "trend": "Uptrend",
 "atr": 88.51,
 "atrPct": 3.04,
-"volRatio": 0.85,
-"avgTradedValueCr": 646.3,
+"volRatio": 0.84,
+"avgTradedValueCr": 646.1,
 "support": [
 2656.3,
 2190.0
@@ -10357,7 +10359,7 @@
 "atr": 42.57,
 "atrPct": 3.59,
 "volRatio": 0.62,
-"avgTradedValueCr": 217.3,
+"avgTradedValueCr": 217.2,
 "support": [
 1185.0,
 1174.5
@@ -10391,8 +10393,8 @@
 "trend": "Sideways",
 "atr": 55.91,
 "atrPct": 2.63,
-"volRatio": 1.05,
-"avgTradedValueCr": 220.6,
+"volRatio": 1.04,
+"avgTradedValueCr": 220.5,
 "support": [
 2080.0,
 2033.5
@@ -10471,7 +10473,7 @@
 133960.0,
 135546.8
 ],
-"hi52": 155107.5,
+"hi52": 155107.6,
 "lo52": 115187.3,
 "pctFromHi52": -15.9,
 "setup": [],
@@ -10604,8 +10606,8 @@
 "trend": "Uptrend",
 "atr": 71.5,
 "atrPct": 2.08,
-"volRatio": 0.89,
-"avgTradedValueCr": 630.3,
+"volRatio": 0.87,
+"avgTradedValueCr": 629.7,
 "support": [
 3371.1,
 3337.3
@@ -10739,8 +10741,8 @@
 "trend": "Uptrend",
 "atr": 19.23,
 "atrPct": 2.02,
-"volRatio": 0.28,
-"avgTradedValueCr": 167.4,
+"volRatio": 0.27,
+"avgTradedValueCr": 167.3,
 "support": [
 923.2,
 839.0
@@ -10771,8 +10773,8 @@
 "trend": "Sideways",
 "atr": 266.0,
 "atrPct": 2.01,
-"volRatio": 0.72,
-"avgTradedValueCr": 493.7,
+"volRatio": 0.71,
+"avgTradedValueCr": 493.4,
 "support": [
 13065.8,
 11125.0
@@ -10841,8 +10843,8 @@
 "trend": "Sideways",
 "atr": 29.31,
 "atrPct": 2.68,
-"volRatio": 1.1,
-"avgTradedValueCr": 219.5,
+"volRatio": 1.08,
+"avgTradedValueCr": 219.2,
 "support": [
 1068.8,
 1024.0
@@ -11050,8 +11052,8 @@
 "trend": "Sideways",
 "atr": 85.43,
 "atrPct": 3.77,
-"volRatio": 0.54,
-"avgTradedValueCr": 285.3,
+"volRatio": 0.53,
+"avgTradedValueCr": 285.2,
 "support": [
 2192.1,
 2144.8
@@ -11085,8 +11087,8 @@
 "trend": "Uptrend",
 "atr": 126.64,
 "atrPct": 3.21,
-"volRatio": 0.37,
-"avgTradedValueCr": 855.2,
+"volRatio": 0.36,
+"avgTradedValueCr": 855.0,
 "support": [
 3915.0,
 3455.0
@@ -11120,7 +11122,7 @@
 "atr": 63.39,
 "atrPct": 2.56,
 "volRatio": 1.21,
-"avgTradedValueCr": 256.4,
+"avgTradedValueCr": 256.3,
 "support": [
 2331.9,
 2305.0
@@ -11190,7 +11192,7 @@
 "atr": 1.73,
 "atrPct": 2.39,
 "volRatio": 0.92,
-"avgTradedValueCr": 43.2,
+"avgTradedValueCr": 43.1,
 "support": [
 66.8
 ],
@@ -11257,7 +11259,7 @@
 "trend": "Sideways",
 "atr": 1.33,
 "atrPct": 1.74,
-"volRatio": 0.46,
+"volRatio": 0.45,
 "avgTradedValueCr": 73.7,
 "support": [
 75.9,
@@ -11325,7 +11327,7 @@
 "atr": 0.97,
 "atrPct": 1.49,
 "volRatio": 0.44,
-"avgTradedValueCr": 69.6,
+"avgTradedValueCr": 69.5,
 "support": [],
 "resistance": [
 69.6,
@@ -11424,8 +11426,8 @@
 "trend": "Downtrend",
 "atr": 6.11,
 "atrPct": 1.93,
-"volRatio": 0.84,
-"avgTradedValueCr": 321.5,
+"volRatio": 0.82,
+"avgTradedValueCr": 321.2,
 "support": [
 313.5,
 312.4
@@ -11494,8 +11496,8 @@
 "trend": "Downtrend",
 "atr": 7.51,
 "atrPct": 2.58,
-"volRatio": 0.39,
-"avgTradedValueCr": 150.1,
+"volRatio": 0.38,
+"avgTradedValueCr": 150.0,
 "support": [
 289.0,
 285.2
@@ -11598,8 +11600,8 @@
 "trend": "Sideways",
 "atr": 24.56,
 "atrPct": 1.92,
-"volRatio": 1.07,
-"avgTradedValueCr": 141.6,
+"volRatio": 1.04,
+"avgTradedValueCr": 141.5,
 "support": [
 1276.5,
 1274.1
@@ -11810,7 +11812,7 @@
 "trend": "Sideways",
 "atr": 51.52,
 "atrPct": 2.93,
-"volRatio": 0.41,
+"volRatio": 0.4,
 "avgTradedValueCr": 88.3,
 "support": [
 1661.3,
@@ -11845,8 +11847,8 @@
 "trend": "Downtrend",
 "atr": 2.95,
 "atrPct": 1.36,
-"volRatio": 0.62,
-"avgTradedValueCr": 212.1,
+"volRatio": 0.59,
+"avgTradedValueCr": 211.8,
 "support": [
 215.5,
 214.2
@@ -11945,7 +11947,7 @@
 "atr": 42.18,
 "atrPct": 4.35,
 "volRatio": 1.61,
-"avgTradedValueCr": 125.2,
+"avgTradedValueCr": 125.3,
 "support": [
 940.0
 ],
@@ -11979,7 +11981,7 @@
 "atr": 48.31,
 "atrPct": 3.0,
 "volRatio": 1.84,
-"avgTradedValueCr": 651.1,
+"avgTradedValueCr": 651.0,
 "support": [
 1594.2,
 1582.4
@@ -12329,7 +12331,7 @@
 "trend": "Downtrend",
 "atr": 637.14,
 "atrPct": 2.16,
-"volRatio": 1.58,
+"volRatio": 1.57,
 "avgTradedValueCr": 76.6,
 "support": [],
 "resistance": [
@@ -12398,8 +12400,8 @@
 "trend": "Downtrend",
 "atr": 19.49,
 "atrPct": 6.55,
-"volRatio": 0.45,
-"avgTradedValueCr": 384.5,
+"volRatio": 0.47,
+"avgTradedValueCr": 384.9,
 "support": [],
 "resistance": [
 362.1,
@@ -12432,8 +12434,8 @@
 "trend": "Sideways",
 "atr": 183.82,
 "atrPct": 3.05,
-"volRatio": 0.71,
-"avgTradedValueCr": 247.2,
+"volRatio": 0.7,
+"avgTradedValueCr": 247.1,
 "support": [
 5768.0,
 5492.0
@@ -12468,7 +12470,7 @@
 "atr": 8.67,
 "atrPct": 2.55,
 "volRatio": 0.39,
-"avgTradedValueCr": 97.6,
+"avgTradedValueCr": 97.5,
 "support": [
 326.0,
 321.3
@@ -12571,8 +12573,8 @@
 "trend": "Uptrend",
 "atr": 35.58,
 "atrPct": 2.25,
-"volRatio": 0.25,
-"avgTradedValueCr": 134.9,
+"volRatio": 0.24,
+"avgTradedValueCr": 134.8,
 "support": [
 1537.1,
 1536.3
@@ -12745,7 +12747,7 @@
 "atr": 156.86,
 "atrPct": 2.21,
 "volRatio": 0.72,
-"avgTradedValueCr": 234.4,
+"avgTradedValueCr": 234.3,
 "support": [],
 "resistance": [
 7662.0,
@@ -12842,8 +12844,8 @@
 "trend": "Sideways",
 "atr": 4.73,
 "atrPct": 1.77,
-"volRatio": 0.51,
-"avgTradedValueCr": 280.7,
+"volRatio": 0.49,
+"avgTradedValueCr": 280.4,
 "support": [
 261.4,
 261.1
@@ -12878,7 +12880,7 @@
 "atr": 29.84,
 "atrPct": 4.24,
 "volRatio": 1.16,
-"avgTradedValueCr": 201.2,
+"avgTradedValueCr": 201.1,
 "support": [],
 "resistance": [
 853.0,
@@ -12911,7 +12913,7 @@
 "trend": "Uptrend",
 "atr": 54.81,
 "atrPct": 3.31,
-"volRatio": 0.44,
+"volRatio": 0.43,
 "avgTradedValueCr": 131.7,
 "support": [
 1577.3,
@@ -13218,8 +13220,8 @@
 "trend": "Sideways",
 "atr": 129.94,
 "atrPct": 3.07,
-"volRatio": 0.6,
-"avgTradedValueCr": 207.4,
+"volRatio": 0.59,
+"avgTradedValueCr": 207.3,
 "support": [
 4234.8,
 4056.7
@@ -13426,8 +13428,8 @@
 "trend": "Downtrend",
 "atr": 23.34,
 "atrPct": 1.9,
-"volRatio": 0.59,
-"avgTradedValueCr": 1999.3,
+"volRatio": 0.58,
+"avgTradedValueCr": 1997.8,
 "support": [
 1152.5,
 1152.2
@@ -13563,8 +13565,8 @@
 "trend": "Downtrend",
 "atr": 40.01,
 "atrPct": 2.3,
-"volRatio": 0.53,
-"avgTradedValueCr": 162.3,
+"volRatio": 0.51,
+"avgTradedValueCr": 162.2,
 "support": [
 1652.9,
 1607.7
@@ -13668,7 +13670,7 @@
 "trend": "Downtrend",
 "atr": 75.99,
 "atrPct": 3.13,
-"volRatio": 0.83,
+"volRatio": 0.82,
 "avgTradedValueCr": 98.4,
 "support": [
 2429.1,
@@ -13808,8 +13810,8 @@
 "trend": "Uptrend",
 "atr": 4.88,
 "atrPct": 2.98,
-"volRatio": 0.23,
-"avgTradedValueCr": 362.6,
+"volRatio": 0.22,
+"avgTradedValueCr": 362.5,
 "support": [
 162.0,
 159.9
@@ -14051,7 +14053,7 @@
 "atr": 22.78,
 "atrPct": 2.61,
 "volRatio": 0.3,
-"avgTradedValueCr": 911.6,
+"avgTradedValueCr": 911.3,
 "support": [
 803.8
 ],
@@ -14119,7 +14121,7 @@
 "trend": "Sideways",
 "atr": 96.99,
 "atrPct": 2.92,
-"volRatio": 0.2,
+"volRatio": 0.19,
 "avgTradedValueCr": 214.1,
 "support": [
 3075.0,
@@ -14154,8 +14156,8 @@
 "trend": "Sideways",
 "atr": 96.41,
 "atrPct": 2.59,
-"volRatio": 0.56,
-"avgTradedValueCr": 142.3,
+"volRatio": 0.55,
+"avgTradedValueCr": 142.2,
 "support": [
 3682.4,
 3601.1
@@ -14364,8 +14366,8 @@
 "trend": "Uptrend",
 "atr": 22.54,
 "atrPct": 2.06,
-"volRatio": 0.62,
-"avgTradedValueCr": 1149.2,
+"volRatio": 0.6,
+"avgTradedValueCr": 1148.5,
 "support": [
 1011.4,
 1000.8
@@ -14399,8 +14401,8 @@
 "trend": "Downtrend",
 "atr": 3.6,
 "atrPct": 2.35,
-"volRatio": 0.45,
-"avgTradedValueCr": 329.5,
+"volRatio": 0.44,
+"avgTradedValueCr": 329.4,
 "support": [
 152.8
 ],
@@ -14503,8 +14505,8 @@
 "trend": "Uptrend",
 "atr": 45.62,
 "atrPct": 2.14,
-"volRatio": 0.43,
-"avgTradedValueCr": 568.9,
+"volRatio": 0.42,
+"avgTradedValueCr": 568.6,
 "support": [
 1872.4,
 1868.3
@@ -14636,8 +14638,8 @@
 "trend": "Downtrend",
 "atr": 0.9,
 "atrPct": 2.89,
-"volRatio": 0.9,
-"avgTradedValueCr": 173.8,
+"volRatio": 0.89,
+"avgTradedValueCr": 173.7,
 "support": [],
 "resistance": [
 39.6,
@@ -14882,8 +14884,8 @@
 "trend": "Sideways",
 "atr": 114.14,
 "atrPct": 2.69,
-"volRatio": 0.3,
-"avgTradedValueCr": 364.3,
+"volRatio": 0.28,
+"avgTradedValueCr": 364.1,
 "support": [
 4064.9,
 4002.0
@@ -15022,8 +15024,8 @@
 "trend": "Sideways",
 "atr": 69.85,
 "atrPct": 2.82,
-"volRatio": 0.59,
-"avgTradedValueCr": 901.6,
+"volRatio": 0.58,
+"avgTradedValueCr": 900.9,
 "support": [
 2408.2,
 2317.0
@@ -15057,8 +15059,8 @@
 "trend": "Uptrend",
 "atr": 26.96,
 "atrPct": 2.37,
-"volRatio": 0.34,
-"avgTradedValueCr": 130.9,
+"volRatio": 0.33,
+"avgTradedValueCr": 130.8,
 "support": [
 1108.2,
 1071.1
@@ -15198,8 +15200,8 @@
 "trend": "Downtrend",
 "atr": 6.35,
 "atrPct": 2.54,
-"volRatio": 0.67,
-"avgTradedValueCr": 268.0,
+"volRatio": 0.66,
+"avgTradedValueCr": 267.8,
 "support": [],
 "resistance": [
 269.9,
@@ -15230,8 +15232,8 @@
 "trend": "Downtrend",
 "atr": 5.15,
 "atrPct": 1.63,
-"volRatio": 0.75,
-"avgTradedValueCr": 158.3,
+"volRatio": 0.74,
+"avgTradedValueCr": 158.2,
 "support": [],
 "resistance": [
 330.8,
@@ -15262,8 +15264,8 @@
 "trend": "Downtrend",
 "atr": 2.6,
 "atrPct": 1.64,
-"volRatio": 0.58,
-"avgTradedValueCr": 410.0,
+"volRatio": 0.56,
+"avgTradedValueCr": 409.6,
 "support": [
 156.7
 ],
@@ -15365,8 +15367,8 @@
 "trend": "Sideways",
 "atr": 29.55,
 "atrPct": 3.32,
-"volRatio": 0.81,
-"avgTradedValueCr": 516.0,
+"volRatio": 0.8,
+"avgTradedValueCr": 515.7,
 "support": [
 886.5,
 866.6
@@ -15741,8 +15743,8 @@
 "trend": "Uptrend",
 "atr": 114.66,
 "atrPct": 2.4,
-"volRatio": 0.33,
-"avgTradedValueCr": 524.7,
+"volRatio": 0.31,
+"avgTradedValueCr": 524.4,
 "support": [
 4772.0,
 4604.1
@@ -15776,8 +15778,8 @@
 "trend": "Uptrend",
 "atr": 113.21,
 "atrPct": 2.21,
-"volRatio": 0.56,
-"avgTradedValueCr": 176.4,
+"volRatio": 0.54,
+"avgTradedValueCr": 176.3,
 "support": [
 4905.0,
 4857.2
@@ -15881,8 +15883,8 @@
 "trend": "Uptrend",
 "atr": 84.49,
 "atrPct": 2.63,
-"volRatio": 0.47,
-"avgTradedValueCr": 462.3,
+"volRatio": 0.46,
+"avgTradedValueCr": 462.0,
 "support": [
 3104.5,
 2836.0
@@ -15986,7 +15988,7 @@
 "trend": "Downtrend",
 "atr": 54.13,
 "atrPct": 2.73,
-"volRatio": 1.21,
+"volRatio": 1.2,
 "avgTradedValueCr": 48.5,
 "support": [],
 "resistance": [
@@ -16054,7 +16056,7 @@
 "trend": "Uptrend",
 "atr": 40.19,
 "atrPct": 3.01,
-"volRatio": 1.05,
+"volRatio": 1.04,
 "avgTradedValueCr": 118.2,
 "support": [
 1240.5,
@@ -16089,8 +16091,8 @@
 "trend": "Downtrend",
 "atr": 14.39,
 "atrPct": 2.97,
-"volRatio": 0.82,
-"avgTradedValueCr": 114.1,
+"volRatio": 0.81,
+"avgTradedValueCr": 114.0,
 "support": [
 476.5
 ],
@@ -16160,8 +16162,8 @@
 "trend": "Sideways",
 "atr": 239.57,
 "atrPct": 2.03,
-"volRatio": 0.7,
-"avgTradedValueCr": 290.8,
+"volRatio": 0.68,
+"avgTradedValueCr": 290.6,
 "support": [
 11396.0,
 10639.0
@@ -16264,8 +16266,8 @@
 "trend": "Sideways",
 "atr": 40.76,
 "atrPct": 3.05,
-"volRatio": 4.21,
-"avgTradedValueCr": 116.6,
+"volRatio": 4.2,
+"avgTradedValueCr": 116.5,
 "support": [
 1308.1,
 1217.5
@@ -16434,7 +16436,7 @@
 "trend": "Sideways",
 "atr": 16.71,
 "atrPct": 4.78,
-"volRatio": 0.51,
+"volRatio": 0.52,
 "avgTradedValueCr": 463.2,
 "support": [
 349.0,
@@ -16503,8 +16505,8 @@
 "trend": "Downtrend",
 "atr": 5.63,
 "atrPct": 2.54,
-"volRatio": 0.48,
-"avgTradedValueCr": 212.6,
+"volRatio": 0.47,
+"avgTradedValueCr": 212.5,
 "support": [
 221.6
 ],
@@ -16676,7 +16678,7 @@
 "atr": 0.33,
 "atrPct": 3.01,
 "volRatio": 0.82,
-"avgTradedValueCr": 341.0,
+"avgTradedValueCr": 340.9,
 "support": [],
 "resistance": [
 12.3,
@@ -16710,7 +16712,7 @@
 "atr": 35.26,
 "atrPct": 3.13,
 "volRatio": 0.54,
-"avgTradedValueCr": 127.4,
+"avgTradedValueCr": 127.3,
 "support": [
 1016.5,
 930.5
@@ -16745,7 +16747,7 @@
 "atr": 82.44,
 "atrPct": 4.28,
 "volRatio": 1.21,
-"avgTradedValueCr": 294.9,
+"avgTradedValueCr": 294.8,
 "support": [],
 "resistance": [
 2456.9,
@@ -16883,8 +16885,8 @@
 "trend": "Sideways",
 "atr": 5.09,
 "atrPct": 2.79,
-"volRatio": 0.54,
-"avgTradedValueCr": 198.9,
+"volRatio": 0.53,
+"avgTradedValueCr": 198.8,
 "support": [
 180.2,
 178.1
@@ -16954,7 +16956,7 @@
 "atr": 0.62,
 "atrPct": 3.13,
 "volRatio": 4.08,
-"avgTradedValueCr": 221.6,
+"avgTradedValueCr": 221.5,
 "support": [
 17.6,
 17.0
@@ -17126,8 +17128,8 @@
 "trend": "Uptrend",
 "atr": 34.01,
 "atrPct": 2.6,
-"volRatio": 0.22,
-"avgTradedValueCr": 169.4,
+"volRatio": 0.21,
+"avgTradedValueCr": 169.3,
 "support": [
 1181.1,
 1152.1
